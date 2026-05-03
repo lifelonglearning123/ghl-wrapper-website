@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For CRM Users — NexusPortal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ─── Reset & Variables ─────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --white:        #FFFFFF;
+      --off-white:    #F0F4FF;
+      --gray-100:     #EEF2FA;
+      --gray-200:     #D8DFEE;
+      --gray-400:     #8896B3;
+      --gray-600:     #5A6A8A;
+      --navy:         #020814;
+      --navy-light:   #060E28;
+      --accent:       #0066FF;
+      --accent-soft:  #D6E8FF;
+      --accent-dark:  #0050CC;
+      --gold:         #E8C060;
+      --green:        #16A34A;
+      --text:         #080E1E;
+      --text-2:       #4A5878;
+      --radius:       14px;
+      --radius-lg:    22px;
+      --shadow-sm:    0 1px 4px rgba(0,0,40,.06), 0 1px 2px rgba(0,0,40,.04);
+      --shadow-md:    0 4px 20px rgba(0,0,40,.09), 0 1px 4px rgba(0,0,40,.05);
+      --shadow-lg:    0 16px 52px rgba(0,0,40,.13), 0 2px 10px rgba(0,0,40,.07);
+      --transition:   0.28s cubic-bezier(0.4, 0, 0.2, 1);
+      --font-display: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body:    'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background: var(--white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      cursor: none;
+    }
+    @media (pointer: coarse) { body { cursor: auto; } }
+
+    /* ─── Scroll Progress ───────────────────────────────────────────── */
+    #scroll-progress {
+      position: fixed; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--accent), #60AAFF, var(--gold));
+      transform-origin: left center; transform: scaleX(0);
+      z-index: 9999; transition: transform 0.1s linear;
+      box-shadow: 0 0 10px rgba(0,102,255,.6);
+    }
+
+    /* ─── Custom Cursor ─────────────────────────────────────────────── */
+    #cursor-dot {
+      position: fixed; pointer-events: none; z-index: 9998;
+      width: 10px; height: 10px; border-radius: 50%;
+      background: var(--accent); opacity: 0.7;
+      transform: translate(-50%, -50%);
+      transition: width 0.2s, height 0.2s, opacity 0.2s;
+      box-shadow: 0 0 10px rgba(0,102,255,.7);
+    }
+    #cursor-ring {
+      position: fixed; pointer-events: none; z-index: 9997;
+      width: 32px; height: 32px; border-radius: 50%;
+      border: 1.5px solid rgba(0,102,255,.4);
+      transform: translate(-50%, -50%);
+      transition: width 0.35s, height 0.35s, border-color 0.2s;
+    }
+    @media (pointer: coarse) { #cursor-dot, #cursor-ring { display: none; } }
+
+    /* ─── Typography ────────────────────────────────────────────────── */
+    h1, h2, h3 { line-height: 1.06; }
+    h1 { font-family: var(--font-display); font-size: clamp(3rem, 6.5vw, 6rem); font-weight: 800; letter-spacing: -0.04em; }
+    h2 { font-family: var(--font-display); font-size: clamp(2.2rem, 4vw, 3.4rem); font-weight: 800; letter-spacing: -0.035em; }
+    h3 { font-size: 1.1rem; font-weight: 700; letter-spacing: -0.02em; }
+    p  { line-height: 1.75; color: var(--text-2); }
+
+    /* ─── Layout ────────────────────────────────────────────────────── */
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
+    .section    { padding: 110px 0; }
+
+    /* ─── Label ─────────────────────────────────────────────────────── */
+    .label {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--font-body); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--accent);
+      background: var(--accent-soft); border-radius: 100px;
+      padding: 6px 16px; margin-bottom: 22px;
+    }
+    .label::before { content:''; width:6px; height:6px; border-radius:50%; background:var(--accent); flex-shrink:0; }
+    .label.green { color: var(--green); background: #DCFCE7; }
+    .label.green::before { background: var(--green); }
+    .label.dark { background: rgba(0,102,255,.2); color: #60AAFF; border: 1px solid rgba(0,102,255,.25); }
+    .label.dark::before { background: #60AAFF; }
+
+    /* ─── Buttons ───────────────────────────────────────────────────── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px;
+      font-family: var(--font-body); font-size: 0.95rem; font-weight: 800;
+      border-radius: 12px; padding: 16px 32px;
+      cursor: none; border: none; text-decoration: none;
+      transition: all var(--transition); white-space: nowrap;
+      position: relative; overflow: hidden; letter-spacing: -0.01em;
+    }
+    .btn svg { width:18px; height:18px; flex-shrink:0; }
+    .btn-primary {
+      background: var(--accent); color: #fff;
+      box-shadow: 0 0 0 1px rgba(0,102,255,.5), 0 8px 32px rgba(0,102,255,.45), 0 0 60px rgba(0,102,255,.2);
+    }
+    .btn-primary:hover { background: #0055DD; transform: translateY(-2px); box-shadow: 0 0 0 1px rgba(0,102,255,.6), 0 12px 44px rgba(0,102,255,.6); }
+    .btn-outline { background: transparent; color: var(--text); border: 2px solid var(--gray-200); }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); transform: translateY(-1px); }
+    .btn-white { background: var(--white); color: var(--navy); font-weight: 800; box-shadow: 0 4px 20px rgba(0,0,0,.2); }
+    .btn-white:hover { background: #F0F6FF; transform: translateY(-2px); box-shadow: 0 16px 48px rgba(0,0,0,.3); }
+    .btn-ghost { background: rgba(255,255,255,.06); color: white; border: 1px solid rgba(255,255,255,.15); backdrop-filter: blur(8px); }
+    .btn-ghost:hover { background: rgba(255,255,255,.14); transform: translateY(-1px); border-color: rgba(255,255,255,.3); }
+
+    /* ─── Animations ────────────────────────────────────────────────── */
+    .fade-up {
+      opacity: 0; transform: translateY(36px);
+      transition: opacity 0.7s cubic-bezier(0.16,1,0.3,1), transform 0.7s cubic-bezier(0.16,1,0.3,1);
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up.d1 { transition-delay: 0.08s; }
+    .fade-up.d2 { transition-delay: 0.16s; }
+    .fade-up.d3 { transition-delay: 0.24s; }
+    .fade-up.d4 { transition-delay: 0.32s; }
+    .fade-up.d5 { transition-delay: 0.40s; }
+    .fade-up.d6 { transition-delay: 0.48s; }
+
+    @keyframes pulse-dot {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(0,102,255,.6); }
+      50% { box-shadow: 0 0 0 6px rgba(0,102,255,0); }
+    }
+    @keyframes drift {
+      0%, 100% { transform: translate(0,0); }
+      33% { transform: translate(4px,-6px); }
+      66% { transform: translate(-4px,4px); }
+    }
+    @keyframes float-up {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes shimmer {
+      0% { transform: translateX(-100%) skewX(-12deg); }
+      100% { transform: translateX(250%) skewX(-12deg); }
+    }
+
+    /* ─── Navigation ────────────────────────────────────────────────── */
+    .nav {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(2,8,20,0.72);
+      backdrop-filter: blur(20px) saturate(1.6);
+      -webkit-backdrop-filter: blur(20px) saturate(1.6);
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      transition: box-shadow var(--transition), background var(--transition);
+    }
+    .nav.scrolled { background: rgba(2,8,20,0.92); box-shadow: 0 1px 0 rgba(255,255,255,.05), 0 8px 32px rgba(0,0,0,.3); }
+    .nav-inner { display: flex; align-items: center; gap: 40px; height: 72px; }
+    .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; flex-shrink: 0; }
+    .logo-icon { width: 36px; height: 36px; }
+    .logo-text { font-family: var(--font-display); font-size: 1.4rem; font-weight: 800; letter-spacing: -0.03em; color: #fff; }
+    .logo-text span { background: linear-gradient(135deg, #60AAFF, var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; margin-left: auto; }
+    .nav-links a { font-size: 0.88rem; font-weight: 600; color: rgba(255,255,255,0.6); text-decoration: none; transition: color var(--transition); position: relative; padding-bottom: 2px; }
+    .nav-links a::after { content:''; position:absolute; bottom:-2px; left:0; right:0; height:2px; background:var(--accent); border-radius:2px; transform:scaleX(0); transform-origin:left; transition:transform 0.25s cubic-bezier(0.16,1,0.3,1); }
+    .nav-links a:hover { color: #fff; }
+    .nav-links a:hover::after { transform: scaleX(1); }
+    .nav-cta { display: flex; align-items: center; gap: 12px; }
+    .nav-cta .btn { padding: 10px 22px; font-size: 0.86rem; cursor: none; }
+    .nav-cta .btn-outline { color: rgba(255,255,255,0.8); border-color: rgba(255,255,255,0.2); background: transparent; }
+    .nav-cta .btn-outline:hover { border-color: var(--accent); color: #fff; background: rgba(0,102,255,0.15); }
+    .nav-cta .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 0 24px rgba(0,102,255,.35); }
+    .nav-cta .btn-primary:hover { background: var(--accent-dark); box-shadow: 0 0 36px rgba(0,102,255,.5); transform: translateY(-1px); }
+    @media (max-width: 768px) { .nav-links { display: none; } }
+
+    /* ─── Hero ──────────────────────────────────────────────────────── */
+    .hero {
+      min-height: calc(100vh - 72px);
+      display: flex; align-items: center;
+      position: relative; overflow: hidden;
+      padding: 90px 0 110px;
+      background: var(--navy);
+    }
+    .hero-bg {
+      position: absolute; inset: 0; pointer-events: none;
+      background:
+        radial-gradient(ellipse 70% 65% at 55% 35%, rgba(0,102,255,.2) 0%, transparent 60%),
+        radial-gradient(ellipse 45% 45% at 10% 75%, rgba(232,192,96,.09) 0%, transparent 55%),
+        radial-gradient(ellipse 35% 35% at 90% 80%, rgba(22,163,74,.08) 0%, transparent 55%);
+    }
+    .hero-bg::before {
+      content: '';
+      position: absolute; inset: 0;
+      background-image: radial-gradient(circle, rgba(255,255,255,0.07) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(ellipse 90% 90% at 50% 50%, black 20%, transparent 100%);
+      animation: drift 22s ease-in-out infinite;
+    }
+    .hero-bg::after {
+      content: '';
+      position: absolute; left: 40%; top: 25%; transform: translate(-50%,-50%);
+      width: 700px; height: 700px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,102,255,.16) 0%, transparent 70%);
+      filter: blur(60px); pointer-events: none;
+    }
+    .hero-content { position: relative; z-index: 1; max-width: 760px; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(22,163,74,.18); color: #4ADE80;
+      border: 1px solid rgba(22,163,74,.3);
+      font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em;
+      padding: 7px 18px 7px 10px; border-radius: 100px; margin-bottom: 32px;
+      backdrop-filter: blur(8px);
+    }
+    .hero-badge-dot {
+      width: 22px; height: 22px; border-radius: 50%;
+      background: linear-gradient(135deg, #16A34A, #4ADE80);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 0 12px rgba(22,163,74,.6);
+    }
+    .hero-badge-dot::after { content:''; width:7px; height:7px; border-radius:50%; background:#fff; }
+    .hero h1 { color: #fff; margin-bottom: 24px; }
+    .hero h1 em {
+      font-style: normal; color: transparent;
+      background: linear-gradient(135deg, #60AAFF, var(--accent));
+      -webkit-background-clip: text; background-clip: text;
+    }
+    .hero-sub {
+      font-size: 1.15rem; line-height: 1.82; color: rgba(255,255,255,0.55);
+      max-width: 600px; margin-bottom: 44px;
+    }
+    .hero-actions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 64px; }
+    .hero-stats {
+      display: flex; align-items: center; gap: 44px; flex-wrap: wrap;
+      padding-top: 44px; border-top: 1px solid rgba(255,255,255,.1);
+    }
+    .hero-stat-num { font-family: var(--font-display); font-size: 2.2rem; font-weight: 800; color: #fff; line-height: 1; letter-spacing: -0.04em; }
+    .hero-stat-label { font-size: 0.8rem; color: rgba(255,255,255,.45); font-weight: 500; margin-top: 5px; }
+
+    /* ─── Benefits Grid ─────────────────────────────────────────────── */
+    .benefits-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 24px; margin-top: 64px;
+    }
+    .benefit-card {
+      background: var(--white); border: 1.5px solid var(--gray-200);
+      border-radius: var(--radius-lg); padding: 36px 30px;
+      box-shadow: var(--shadow-sm);
+      transition: all 0.35s cubic-bezier(0.16,1,0.3,1);
+      border-top: 4px solid transparent;
+      position: relative; overflow: hidden;
+    }
+    .benefit-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-8px); }
+    .benefit-card::after {
+      content: ''; position: absolute; top:0; left:0;
+      width: 40%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.6), transparent);
+      transform: translateX(-100%) skewX(-12deg);
+    }
+    .benefit-card:hover::after { animation: shimmer 0.7s ease forwards; }
+    .benefit-card.bc-blue   { border-top-color: #0066FF; }
+    .benefit-card.bc-green  { border-top-color: #16A34A; }
+    .benefit-card.bc-purple { border-top-color: #9333EA; }
+    .benefit-card.bc-orange { border-top-color: #EA580C; }
+    .benefit-card.bc-rose   { border-top-color: #E11D48; }
+    .benefit-card.bc-teal   { border-top-color: #0891B2; }
+    .benefit-card.bc-gold   { border-top-color: var(--gold); }
+    .benefit-card.bc-indigo { border-top-color: #4F46E5; }
+    .benefit-icon {
+      width: 56px; height: 56px; border-radius: 16px;
+      display: flex; align-items: center; justify-content: center; margin-bottom: 22px;
+    }
+    .benefit-icon svg { width: 28px; height: 28px; }
+    .benefit-card h3 { font-size: 1.08rem; margin-bottom: 10px; color: var(--text); }
+    .benefit-card p  { font-size: 0.9rem; line-height: 1.75; }
+    .bi-blue   { background: radial-gradient(circle at 30% 30%, #C0D8FF, #E0EEFF); color: #0066FF; }
+    .bi-green  { background: radial-gradient(circle at 30% 30%, #BBF7D0, #DCFCE7); color: #16A34A; }
+    .bi-purple { background: radial-gradient(circle at 30% 30%, #DDD6FE, #FAF5FF); color: #9333EA; }
+    .bi-orange { background: radial-gradient(circle at 30% 30%, #FED7AA, #FFF7ED); color: #EA580C; }
+    .bi-rose   { background: radial-gradient(circle at 30% 30%, #FECDD3, #FFF1F2); color: #E11D48; }
+    .bi-teal   { background: radial-gradient(circle at 30% 30%, #A5F3FC, #ECFEFF); color: #0891B2; }
+    .bi-gold   { background: radial-gradient(circle at 30% 30%, #FDE68A, #FFFBEB); color: #B45309; }
+    .bi-indigo { background: radial-gradient(circle at 30% 30%, #C7D2FE, #EEF2FF); color: #4F46E5; }
+
+    /* ─── Feature Highlight (alternating) ──────────────────────────── */
+    .feature-highlight {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 80px; align-items: center;
+    }
+    .feature-highlight.reverse { direction: rtl; }
+    .feature-highlight.reverse > * { direction: ltr; }
+    .fh-text h2 { margin-bottom: 20px; }
+    .fh-text p  { font-size: 1.05rem; margin-bottom: 32px; }
+    .fh-list { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-bottom: 36px; }
+    .fh-list li {
+      display: flex; align-items: flex-start; gap: 12px;
+      font-size: 0.95rem; color: var(--text-2); font-weight: 500;
+    }
+    .fh-check {
+      width: 22px; height: 22px; border-radius: 50%; flex-shrink: 0;
+      background: #DCFCE7; display: flex; align-items: center; justify-content: center; margin-top: 1px;
+    }
+    .fh-check svg { width: 12px; height: 12px; color: #16A34A; }
+    .fh-visual {
+      border-radius: var(--radius-lg); overflow: hidden;
+      background: linear-gradient(135deg, #020C20 0%, #0A2060 60%, #0A1E55 100%);
+      border: 1px solid rgba(0,102,255,.15);
+      box-shadow: var(--shadow-lg), 0 0 40px rgba(0,102,255,.12);
+      aspect-ratio: 4/3;
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .fh-visual-inner {
+      display: flex; flex-direction: column; align-items: center; gap: 16px;
+      position: relative; z-index: 1;
+    }
+    .fh-visual-icon {
+      width: 80px; height: 80px; border-radius: 24px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2.2rem;
+      background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+      backdrop-filter: blur(8px);
+      animation: float-up 4s ease-in-out infinite;
+    }
+    .fh-visual-label { font-size: 0.82rem; font-weight: 700; color: rgba(255,255,255,.5); letter-spacing: 0.06em; }
+
+    /* ─── Dark Section ──────────────────────────────────────────────── */
+    .section-dark {
+      background: #040C1E;
+      color: var(--white);
+      position: relative; overflow: hidden;
+    }
+    .section-dark::before {
+      content: '';
+      position: absolute; inset: 0; pointer-events: none;
+      background-image: radial-gradient(circle, rgba(255,255,255,.05) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(ellipse 100% 100% at 50% 50%, black, transparent);
+    }
+    .section-dark p { color: rgba(255,255,255,.55); }
+    .section-dark h2 { color: #fff; }
+    .section-dark h3 { color: #fff; }
+
+    /* ─── Steps ─────────────────────────────────────────────────────── */
+    .steps-row {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      gap: 0; margin-top: 64px; position: relative;
+    }
+    .steps-row::before {
+      content: '';
+      position: absolute; top: 28px; left: calc(12.5% + 28px); right: calc(12.5% + 28px);
+      height: 1px; background: linear-gradient(90deg, rgba(0,102,255,.3), rgba(0,102,255,.1));
+    }
+    .step-col {
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      padding: 0 20px;
+    }
+    .step-num-circle {
+      width: 56px; height: 56px; border-radius: 50%;
+      background: rgba(0,102,255,.15); border: 1px solid rgba(0,102,255,.3);
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-display); font-size: 1.2rem; font-weight: 800; color: #60AAFF;
+      margin-bottom: 20px; position: relative; z-index: 1;
+      transition: all var(--transition);
+    }
+    .step-col:hover .step-num-circle { background: var(--accent); color: #fff; border-color: var(--accent); box-shadow: 0 0 24px rgba(0,102,255,.5); }
+    .step-col h3 { font-size: 1rem; margin-bottom: 8px; color: #fff; }
+    .step-col p  { font-size: 0.88rem; line-height: 1.7; }
+
+    /* ─── Testimonials ──────────────────────────────────────────────── */
+    .testimonials-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 24px; margin-top: 64px;
+    }
+    .testimonial-card {
+      background: var(--white); border: 1.5px solid var(--gray-200);
+      border-radius: var(--radius-lg); padding: 32px 28px;
+      box-shadow: var(--shadow-sm); transition: all var(--transition);
+      position: relative;
+    }
+    .testimonial-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+    .testimonial-card::before { content: '\201C'; font-family: Georgia, serif; font-size: 5rem; line-height: 1; color: var(--accent-soft); position: absolute; top: 12px; left: 24px; }
+    .testimonial-text { font-size: 0.95rem; line-height: 1.8; color: var(--text-2); margin-bottom: 24px; padding-top: 28px; font-style: italic; }
+    .testimonial-author { display: flex; align-items: center; gap: 12px; }
+    .t-avatar { width: 42px; height: 42px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.82rem; font-weight: 800; flex-shrink: 0; }
+    .t-name  { font-size: 0.9rem; font-weight: 700; color: var(--text); }
+    .t-role  { font-size: 0.8rem; color: var(--text-2); }
+    .stars   { display: flex; gap: 3px; margin-bottom: 16px; }
+    .star    { color: var(--gold); font-size: 1rem; }
+
+    /* ─── Pricing Card ──────────────────────────────────────────────── */
+    .pricing-single {
+      max-width: 520px; margin: 64px auto 0;
+      background: var(--white); border-radius: var(--radius-lg);
+      border: 1.5px solid var(--gray-200);
+      box-shadow: 0 0 0 1px rgba(0,102,255,.08), 0 28px 90px rgba(0,102,255,.12);
+      padding: 48px 44px; position: relative;
+      transition: all 0.35s cubic-bezier(0.16,1,0.3,1);
+      text-align: center;
+    }
+    .pricing-single::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--accent), #60AAFF, var(--gold));
+      border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    }
+    .pricing-single:hover { box-shadow: 0 0 0 1px rgba(0,102,255,.2), 0 40px 120px rgba(0,102,255,.22); transform: translateY(-6px); }
+    .pricing-single .price { font-family: var(--font-display); font-size: 5rem; font-weight: 800; color: var(--text); line-height: 1; letter-spacing: -0.04em; }
+    .pricing-single .price span { font-size: 1.8rem; vertical-align: super; font-weight: 700; }
+    .pricing-single .price-period { font-size: 0.9rem; color: var(--text-2); margin-bottom: 36px; }
+    .pricing-single h3 { font-size: 1.4rem; margin-bottom: 6px; font-family: var(--font-display); font-weight: 800; }
+    .pricing-single .pricing-desc { font-size: 0.9rem; color: var(--text-2); margin-bottom: 28px; }
+    .perks { list-style: none; display: flex; flex-direction: column; gap: 13px; margin-bottom: 36px; text-align: left; }
+    .perk { display: flex; align-items: flex-start; gap: 12px; font-size: 0.9rem; color: var(--text-2); }
+    .perk-check { width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0; margin-top: 1px; background: #D6E8FF; display: flex; align-items: center; justify-content: center; }
+    .perk-check svg { width: 11px; height: 11px; color: var(--accent); }
+    .pricing-note { font-size: 0.8rem; color: var(--text-2); margin-top: 14px; }
+
+    /* ─── CTA Section ───────────────────────────────────────────────── */
+    .cta-section {
+      background: linear-gradient(140deg, #020814 0%, #061530 45%, #020810 100%);
+      text-align: center; padding: 120px 0;
+      position: relative; overflow: hidden;
+    }
+    .cta-section::before {
+      content: '';
+      position: absolute; inset: 0; pointer-events: none;
+      background-image: radial-gradient(circle, rgba(255,255,255,.03) 1px, transparent 1px);
+      background-size: 44px 44px;
+    }
+    .cta-section::after {
+      content: '';
+      position: absolute; left: 50%; top: 40%; transform: translate(-50%,-50%);
+      width: 800px; height: 500px; border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,102,255,.14) 0%, transparent 70%);
+      filter: blur(80px); pointer-events: none;
+    }
+    .cta-section h2 { color: #fff; max-width: 660px; margin: 0 auto 16px; position: relative; z-index: 1; }
+    .cta-section h2 em { font-style: normal; color: var(--gold); }
+    .cta-section p { color: rgba(255,255,255,.6); max-width: 500px; margin: 0 auto 44px; font-size: 1.05rem; position: relative; z-index: 1; }
+    .cta-actions { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; position: relative; z-index: 1; }
+
+    /* ─── Footer ────────────────────────────────────────────────────── */
+    footer { background: #020814; padding: 64px 0 40px; position: relative; }
+    footer::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0; height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(0,102,255,.5), rgba(232,192,96,.35), rgba(0,102,255,.5), transparent);
+    }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+    .footer-tagline { font-size: 0.88rem; color: rgba(255,255,255,.4); line-height: 1.7; max-width: 260px; }
+    .footer-col h4 { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(255,255,255,.3); margin-bottom: 16px; }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .footer-links a { font-size: 0.88rem; color: rgba(255,255,255,.5); text-decoration: none; transition: color var(--transition); position: relative; display: inline-block; padding-bottom: 1px; }
+    .footer-links a::after { content:''; position:absolute; bottom:0; left:0; right:100%; height:1px; background:var(--gold); transition:right 0.3s cubic-bezier(0.16,1,0.3,1); }
+    .footer-links a:hover { color: #fff; }
+    .footer-links a:hover::after { right: 0; }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,.06); padding-top: 28px; display: flex; align-items: center; justify-content: space-between; font-size: 0.82rem; color: rgba(255,255,255,.25); }
+
+    /* ─── Responsive ────────────────────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .benefits-grid { grid-template-columns: repeat(2, 1fr); }
+      .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .feature-highlight { grid-template-columns: 1fr; gap: 48px; }
+      .feature-highlight.reverse { direction: ltr; }
+      .steps-row { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+      .steps-row::before { display: none; }
+    }
+    @media (max-width: 768px) {
+      .section { padding: 72px 0; }
+      .benefits-grid { grid-template-columns: 1fr; }
+      .testimonials-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+      .steps-row { grid-template-columns: 1fr; }
+      .hero-stats { gap: 28px; }
+      .pricing-single { padding: 36px 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div id="scroll-progress"></div>
+  <div id="cursor-ring"></div>
+  <div id="cursor-dot"></div>
+
+  <!-- ═══════════════ NAVIGATION ═══════════════ -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="index.html" class="logo">
+          <svg class="logo-icon" viewBox="0 0 34 34" fill="none">
+            <defs>
+              <linearGradient id="nodeGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0066FF"/>
+                <stop offset="100%" stop-color="#60AAFF"/>
+              </linearGradient>
+            </defs>
+            <circle cx="17" cy="7" r="4.5" fill="url(#nodeGrad)"/>
+            <circle cx="7" cy="26" r="4.5" fill="rgba(255,255,255,0.3)"/>
+            <circle cx="27" cy="26" r="4.5" fill="rgba(255,255,255,0.3)"/>
+            <line x1="17" y1="11.5" x2="7" y2="21.5" stroke="rgba(255,255,255,.25)" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="17" y1="11.5" x2="27" y2="21.5" stroke="rgba(255,255,255,.25)" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="9" y1="26" x2="25" y2="26" stroke="rgba(255,255,255,.25)" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span class="logo-text">Nexus<span>Portal</span></span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#benefits">Benefits</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="index.html">For Resellers</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a href="index.html" class="btn btn-outline">For Resellers</a>
+          <a href="#pricing" class="btn btn-primary">Get Access — $100/mo</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge fade-up">
+          <div class="hero-badge-dot"></div>
+          Built for business owners &amp; teams
+        </div>
+        <h1 class="fade-up d1">
+          Your business.<br/>
+          <em>Fully organised.</em><br/>
+          Always growing.
+        </h1>
+        <div style="width:72px;height:3px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:2px;margin-bottom:28px;" class="fade-up d2"></div>
+        <p class="hero-sub fade-up d2">
+          NexusPortal gives you a powerful, professional CRM platform under your provider's brand — with every tool you need to manage contacts, close deals, run campaigns, and grow your business from a single dashboard.
+        </p>
+        <div class="hero-actions fade-up d3">
+          <a href="#pricing" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 7l5 5-5 5"/><path d="M6 12h12"/></svg>
+            Get Client Access — $100/mo
+          </a>
+          <a href="#benefits" class="btn btn-ghost">See all benefits</a>
+        </div>
+        <div class="hero-stats fade-up d4">
+          <div class="hero-stat">
+            <div class="hero-stat-num">10+</div>
+            <div class="hero-stat-label">Tools in one platform</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">100%</div>
+            <div class="hero-stat-label">Your data, isolated</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">$0</div>
+            <div class="hero-stat-label">Hidden fees</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-num">24/7</div>
+            <div class="hero-stat-label">Platform access</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ BENEFITS ═══════════════ -->
+  <section class="section" id="benefits">
+    <div class="container">
+      <div class="label fade-up">Everything included</div>
+      <h2 class="fade-up d1">Every tool your business<br/>needs — in one place.</h2>
+      <p class="fade-up d2" style="max-width:560px;margin-top:12px;">
+        No switching between apps. No missed follow-ups. No lost leads. NexusPortal brings your entire customer operation into a single, beautifully branded platform.
+      </p>
+
+      <div class="benefits-grid">
+
+        <div class="benefit-card bc-blue fade-up d1">
+          <div class="benefit-icon bi-blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/>
+            </svg>
+          </div>
+          <h3>Full Contact Management</h3>
+          <p>Store, search, and organise every customer and lead in one place. Add notes, tags, and custom fields. Instantly pull up anyone's full history in seconds.</p>
+        </div>
+
+        <div class="benefit-card bc-green fade-up d2">
+          <div class="benefit-icon bi-green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3>Visual Sales Pipelines</h3>
+          <p>Track every deal through a drag-and-drop pipeline. See exactly where each opportunity stands, spot bottlenecks instantly, and close more deals faster.</p>
+        </div>
+
+        <div class="benefit-card bc-purple fade-up d3">
+          <div class="benefit-icon bi-purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+            </svg>
+          </div>
+          <h3>Unified Conversations Inbox</h3>
+          <p>SMS, email, and calls — all in a single inbox. Never miss a message. Reply to any customer from any channel without switching apps or losing context.</p>
+        </div>
+
+        <div class="benefit-card bc-orange fade-up d4">
+          <div class="benefit-icon bi-orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3>Calendar &amp; Smart Booking</h3>
+          <p>A fully integrated booking system that syncs with your calendar. Clients book appointments online, reminders send automatically, and no-shows drop dramatically.</p>
+        </div>
+
+        <div class="benefit-card bc-teal fade-up d5">
+          <div class="benefit-icon bi-teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .92h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <h3>Call Transcription</h3>
+          <p>Every call is automatically recorded and transcribed. Search conversations by keyword, review what was said, and use real call data to coach your team and improve every interaction.</p>
+        </div>
+
+        <div class="benefit-card bc-rose fade-up d6">
+          <div class="benefit-icon bi-rose">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <h3>Marketing Automation</h3>
+          <p>Build automated follow-up sequences that run 24/7. New lead comes in? They get a personalised email and SMS automatically — without you lifting a finger.</p>
+        </div>
+
+        <div class="benefit-card bc-gold fade-up d1">
+          <div class="benefit-icon bi-gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/>
+            </svg>
+          </div>
+          <h3>Retargeting &amp; Campaigns</h3>
+          <p>Re-engage cold leads and past customers with targeted campaigns. Segment your audience, craft the right message, and send it at the right time — automatically.</p>
+        </div>
+
+        <div class="benefit-card bc-indigo fade-up d2">
+          <div class="benefit-icon bi-indigo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/>
+              <rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+            </svg>
+          </div>
+          <h3>Complete Data Isolation</h3>
+          <p>Your data is entirely your own. Fully isolated with its own API key and data boundary — no other business can see your contacts, conversations, or pipeline. Ever.</p>
+        </div>
+
+        <div class="benefit-card bc-green fade-up d3">
+          <div class="benefit-icon bi-green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6" y1="20" x2="6" y2="14"/>
+            </svg>
+          </div>
+          <h3>Live Business Reporting</h3>
+          <p>Dashboards that show you exactly what's working — pipeline value, conversion rates, campaign performance, and revenue forecasts. Make decisions based on real data, not gut feel.</p>
+        </div>
+
+        <div class="benefit-card bc-blue fade-up d4">
+          <div class="benefit-icon bi-blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <line x1="23" y1="11" x2="17" y2="11"/>
+              <line x1="20" y1="8" x2="20" y2="14"/>
+            </svg>
+          </div>
+          <h3>Unlimited Users</h3>
+          <p>Add your entire team at no extra cost. Staff, sales reps, managers — everyone gets their own login and access level. No per-seat fees, ever.</p>
+        </div>
+
+        <div class="benefit-card bc-teal fade-up d5">
+          <div class="benefit-icon bi-teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <ellipse cx="12" cy="5" rx="9" ry="3"/>
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+            </svg>
+          </div>
+          <h3>Unlimited Contacts</h3>
+          <p>No caps on your database. Whether you have 500 or 500,000 contacts, the platform handles it all — fast search, instant filtering, zero slowdown.</p>
+        </div>
+
+        <div class="benefit-card bc-purple fade-up d6">
+          <div class="benefit-icon bi-purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/>
+              <path d="M6 9v6"/><path d="M9 6h6"/><path d="M15.5 7.5l-7 7"/>
+            </svg>
+          </div>
+          <h3>API Integration</h3>
+          <p>Connect NexusPortal to the other tools in your stack. Zapier, webhooks, or direct API — sync data in and out so everything stays in perfect alignment.</p>
+        </div>
+
+        <div class="benefit-card bc-rose fade-up d1" style="border-top-color:#E11D48;background:linear-gradient(160deg,#fff 60%,#FFF1F2);">
+          <div class="benefit-icon bi-rose">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2a10 10 0 1010 10A10 10 0 0012 2z"/>
+              <path d="M12 8v4l3 3"/>
+              <circle cx="12" cy="12" r="1" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3>AI-Enabled Platform</h3>
+          <p>Built-in AI assists with call summaries, suggested replies, lead scoring, and campaign copy — so your team works smarter and responds faster without extra effort.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FEATURE HIGHLIGHTS ═══════════════ -->
+  <section class="section" style="background:#F5F8FF;overflow:hidden;" id="how-it-works">
+    <div class="container">
+
+      <!-- Highlight 1 -->
+      <div class="feature-highlight fade-up" style="margin-bottom:100px;">
+        <div class="fh-text">
+          <div class="label green">Contacts &amp; Conversations</div>
+          <h2>Every customer. Every conversation. One place.</h2>
+          <p>Stop juggling spreadsheets, inboxes, and sticky notes. NexusPortal keeps a complete, searchable record of every customer — their contact details, every message, every call, every deal. Your whole team stays on the same page.</p>
+          <ul class="fh-list">
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Unlimited contacts with full activity history
+            </li>
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              SMS, email, and call logs all in one timeline
+            </li>
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Custom tags and fields for your industry
+            </li>
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Instant search across your entire contact base
+            </li>
+          </ul>
+        </div>
+        <div class="fh-visual">
+          <div class="fh-visual-inner">
+            <div class="fh-visual-icon">👥</div>
+            <div class="fh-visual-label">CONTACT TIMELINE</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlight 2 -->
+      <div class="feature-highlight reverse fade-up" style="margin-bottom:100px;">
+        <div class="fh-text">
+          <div class="label" style="background:rgba(147,51,234,.1);color:#9333EA;">border:1px solid rgba(147,51,234,.2)">Pipeline &amp; Sales</div>
+          <div class="label" style="background:rgba(147,51,234,.1);color:#9333EA;border:1px solid rgba(147,51,234,.2);">Sales Pipelines</div>
+          <h2>See every deal. Close more of them.</h2>
+          <p>A visual drag-and-drop pipeline shows you exactly where every opportunity sits. Move deals forward, spot what's stalling, and know your forecast at a glance. No more deals falling through the cracks.</p>
+          <ul class="fh-list">
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Multiple pipelines for different products or services
+            </li>
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Drag-and-drop deal cards between stages
+            </li>
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Automatic tasks and follow-ups triggered on stage change
+            </li>
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Revenue forecasting based on live pipeline data
+            </li>
+          </ul>
+        </div>
+        <div class="fh-visual" style="background:linear-gradient(135deg,#1A0030 0%,#2D0060 60%,#1A0040 100%);">
+          <div class="fh-visual-inner">
+            <div class="fh-visual-icon">📊</div>
+            <div class="fh-visual-label">DEAL PIPELINE</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlight 3 -->
+      <div class="feature-highlight fade-up">
+        <div class="fh-text">
+          <div class="label" style="background:rgba(234,88,12,.1);color:#EA580C;border:1px solid rgba(234,88,12,.2);">Automation</div>
+          <h2>Follow up automatically.<br/>Convert more, work less.</h2>
+          <p>Build once, run forever. Set up automated sequences that send the right message at the right time — whether a lead just opted in, a booking was made, or a deal went quiet. Your business keeps working even when you're not.</p>
+          <ul class="fh-list">
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Automated SMS and email follow-up sequences
+            </li>
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Trigger automations from bookings, form fills, or deal stages
+            </li>
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Re-engagement campaigns for cold or lapsed contacts
+            </li>
+            <li>
+              <div class="fh-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>
+              Full analytics to see which sequences convert best
+            </li>
+          </ul>
+        </div>
+        <div class="fh-visual" style="background:linear-gradient(135deg,#1A0C00 0%,#3D1800 60%,#1A0A00 100%);">
+          <div class="fh-visual-inner">
+            <div class="fh-visual-icon">⚡</div>
+            <div class="fh-visual-label">AUTOMATION BUILDER</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ HOW IT WORKS ═══════════════ -->
+  <section class="section section-dark">
+    <div class="container" style="position:relative;z-index:1;">
+      <div style="text-align:center;">
+        <div class="label dark fade-up" style="margin:0 auto 22px;">Getting started</div>
+        <h2 class="fade-up d1">Up and running in minutes</h2>
+        <p class="fade-up d2" style="max-width:480px;margin:12px auto 0;">Your provider sets everything up. You just log in and start growing.</p>
+      </div>
+      <div class="steps-row">
+        <div class="step-col fade-up d1">
+          <div class="step-num-circle">1</div>
+          <h3>Receive your invite</h3>
+          <p>Your CRM provider sends you a login link to your dedicated branded portal — hosted on their custom domain.</p>
+        </div>
+        <div class="step-col fade-up d2">
+          <div class="step-num-circle">2</div>
+          <h3>Log in to your portal</h3>
+          <p>Access your fully branded platform. It looks and feels like proprietary software built just for you.</p>
+        </div>
+        <div class="step-col fade-up d3">
+          <div class="step-num-circle">3</div>
+          <h3>Import your contacts</h3>
+          <p>Bring in your existing database with a simple CSV upload. Your contacts and history are live immediately.</p>
+        </div>
+        <div class="step-col fade-up d4">
+          <div class="step-num-circle">4</div>
+          <h3>Start closing deals</h3>
+          <p>Set up your pipeline, activate your first automation, and watch leads convert while you focus on what matters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ TESTIMONIALS ═══════════════ -->
+  <section class="section">
+    <div class="container">
+      <div class="label fade-up">What users say</div>
+      <h2 class="fade-up d1">Businesses already winning<br/>with NexusPortal</h2>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card fade-up d1">
+          <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          <p class="testimonial-text">"We were losing leads because nobody was following up fast enough. Since moving to NexusPortal, our automated sequences handle the first five touchpoints instantly. Conversion rate is up 40%."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#DBEAFE,#C0D8FF);color:#0066FF;">JM</div>
+            <div>
+              <div class="t-name">James Mitchell</div>
+              <div class="t-role">Founder, Mitchell Home Services</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up d2">
+          <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          <p class="testimonial-text">"Having calls automatically transcribed has been a game changer. I can search any conversation, train new staff on real calls, and never worry about forgetting what a client asked for."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#DCFCE7,#BBF7D0);color:#16A34A;">SR</div>
+            <div>
+              <div class="t-name">Sophie Reynolds</div>
+              <div class="t-role">Director, Reynolds Legal Group</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-up d3">
+          <div class="stars"><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+          <p class="testimonial-text">"The booking system alone was worth it. Clients book, get a reminder, and show up. I went from 30% no-show rates to under 5%. It paid for itself in the first week."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar" style="background:linear-gradient(135deg,#FAF5FF,#DDD6FE);color:#9333EA;">DK</div>
+            <div>
+              <div class="t-name">David Kowalski</div>
+              <div class="t-role">Owner, Kowalski Consulting</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PRICING ═══════════════ -->
+  <section class="section" style="background:#F5F8FF;" id="pricing">
+    <div class="container">
+      <div style="text-align:center;">
+        <div class="label fade-up" style="margin:0 auto 22px;">Simple pricing</div>
+        <h2 class="fade-up d1">One plan. Everything included.</h2>
+        <p class="fade-up d2" style="max-width:460px;margin:12px auto 0;">No feature tiers. No per-seat fees. Just one flat monthly price for your entire business.</p>
+      </div>
+      <div class="pricing-single fade-up d2">
+        <h3>Client Access Plan</h3>
+        <p class="pricing-desc">For businesses using a NexusPortal-powered CRM</p>
+        <div class="price"><span>$</span>100</div>
+        <div class="price-period">per month &nbsp;·&nbsp; cancel anytime</div>
+        <ul class="perks">
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>Full access to your provider's branded CRM portal</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>Unlimited users — add your whole team, no extra cost</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>Unlimited contacts, deals, and pipeline stages</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>Unified SMS, email &amp; call inbox</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>Calendar &amp; online booking with automated reminders</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>Call recording &amp; automatic transcription</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>Marketing automation &amp; retargeting campaigns</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>API integration — connect your existing tools</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>AI-powered call summaries, replies &amp; lead scoring</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>Live reporting &amp; revenue dashboards</li>
+          <li class="perk"><div class="perk-check"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="1.5 6 4.5 9 10.5 3"/></svg></div>100% isolated data — private to your account only</li>
+        </ul>
+        <a href="#" class="btn btn-primary" style="width:100%;justify-content:center;font-size:1rem;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M13 7l5 5-5 5"/><path d="M6 12h12"/></svg>
+          Get Client Access — $100/mo
+        </a>
+        <p class="pricing-note">Access is typically set up by your CRM provider. <a href="mailto:hello@nexusportal.io" style="color:var(--accent);text-decoration:none;font-weight:600;">Contact us</a> if you need help getting started.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CTA ═══════════════ -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="label dark fade-up" style="margin:0 auto 24px;">Ready to get started?</div>
+      <h2 class="fade-up d1">Stop managing your business<br/>in five different apps.<br/><em>Do it all in one.</em></h2>
+      <p class="fade-up d2">Get your branded CRM portal today and start turning more leads into customers — automatically.</p>
+      <div class="cta-actions fade-up d3">
+        <a href="#pricing" class="btn btn-white">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" width="18" height="18"><path d="M13 7l5 5-5 5"/><path d="M6 12h12"/></svg>
+          Get Client Access — $100/mo
+        </a>
+        <a href="mailto:hello@nexusportal.io" class="btn btn-ghost">Talk to your provider</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="logo" style="margin-bottom:16px;display:inline-flex;">
+            <svg class="logo-icon" viewBox="0 0 34 34" fill="none">
+              <defs>
+                <linearGradient id="nodeGradF" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0066FF"/>
+                  <stop offset="100%" stop-color="#60AAFF"/>
+                </linearGradient>
+              </defs>
+              <circle cx="17" cy="7" r="4.5" fill="url(#nodeGradF)"/>
+              <circle cx="7" cy="26" r="4.5" fill="rgba(255,255,255,0.55)"/>
+              <circle cx="27" cy="26" r="4.5" fill="rgba(255,255,255,0.55)"/>
+              <line x1="17" y1="11.5" x2="7" y2="21.5" stroke="rgba(255,255,255,.2)" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="17" y1="11.5" x2="27" y2="21.5" stroke="rgba(255,255,255,.2)" stroke-width="1.8" stroke-linecap="round"/>
+              <line x1="9" y1="26" x2="25" y2="26" stroke="rgba(255,255,255,.2)" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+            <span class="logo-text" style="color:white;">Nexus<span style="background:linear-gradient(135deg,#60AAFF,#0066FF);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Portal</span></span>
+          </a>
+          <p class="footer-tagline">The white-label CRM platform powering businesses across the world — under your provider's brand.</p>
+        </div>
+        <div class="footer-col">
+          <h4>For Users</h4>
+          <ul class="footer-links">
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>For Resellers</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#integrations">Integrations</a></li>
+            <li><a href="index.html#pricing">Reseller Pricing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#">About</a></li>
+            <li><a href="mailto:hello@nexusportal.io">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 NexusPortal. All rights reserved.</span>
+        <span>White-label CRM infrastructure for ambitious agencies.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll progress
+    const bar = document.getElementById('scroll-progress');
+    window.addEventListener('scroll', () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = `scaleX(${window.scrollY / max})`;
+    }, { passive: true });
+
+    // Custom cursor
+    const dot = document.getElementById('cursor-dot');
+    const ring = document.getElementById('cursor-ring');
+    let rx = 0, ry = 0, dx = 0, dy = 0;
+    document.addEventListener('mousemove', e => { dx = e.clientX; dy = e.clientY; });
+    (function animate() {
+      rx += (dx - rx) * 0.12; ry += (dy - ry) * 0.12;
+      if (dot)  { dot.style.left  = dx + 'px'; dot.style.top  = dy + 'px'; }
+      if (ring) { ring.style.left = rx + 'px'; ring.style.top = ry + 'px'; }
+      requestAnimationFrame(animate);
+    })();
+    document.querySelectorAll('a, button, .benefit-card, .testimonial-card').forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        if (dot)  { dot.style.width = '18px'; dot.style.height = '18px'; dot.style.opacity = '0.9'; }
+        if (ring) { ring.style.width = '52px'; ring.style.height = '52px'; ring.style.borderColor = 'rgba(0,102,255,.6)'; }
+      });
+      el.addEventListener('mouseleave', () => {
+        if (dot)  { dot.style.width = '10px'; dot.style.height = '10px'; dot.style.opacity = '0.7'; }
+        if (ring) { ring.style.width = '32px'; ring.style.height = '32px'; ring.style.borderColor = 'rgba(0,102,255,.4)'; }
+      });
+    });
+
+    // Sticky nav
+    window.addEventListener('scroll', () => {
+      document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 10);
+    }, { passive: true });
+
+    // Fade-up on scroll
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+    setTimeout(() => {
+      document.querySelectorAll('.fade-up').forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight) el.classList.add('visible');
+      });
+    }, 80);
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href');
+        if (id.length > 1 && document.querySelector(id)) {
+          e.preventDefault();
+          document.querySelector(id).scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>

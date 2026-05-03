@@ -1,0 +1,5975 @@
+1
+00:02:40,840 --> 00:02:45,840
+<v Chao liu>Good
+
+2
+00:02:53,097 --> 00:02:56,936
+morning.
+
+3
+00:02:56,937 --> 00:02:59,018
+Good morning. Oh, evening.
+
+4
+00:02:59,098 --> 00:03:01,159
+How are you? I'm well,
+
+5
+00:03:01,160 --> 00:03:03,878
+I'm well. Yourself? I'm good,
+
+6
+00:03:03,879 --> 00:03:07,698
+I'm good, brother, I'm good. How's your day off?
+
+7
+00:03:08,748 --> 00:03:10,755
+I should say you're on break or something,
+
+8
+00:03:10,756 --> 00:03:15,501
+right? Yeah, we, we went to Tunisia for a
+
+9
+00:03:15,894 --> 00:03:18,118
+week and a half. Oh,
+
+10
+00:03:18,119 --> 00:03:20,566
+wow. Wow.
+
+11
+00:03:20,693 --> 00:03:23,125
+So that's good. I mean,
+
+12
+00:03:23,209 --> 00:03:26,548
+it, it is, it is kind of a season at your end,
+
+13
+00:03:26,549 --> 00:03:29,091
+right? It is what's up.
+
+14
+00:03:29,092 --> 00:03:34,091
+Are
+
+15
+00:03:34,209 --> 00:03:36,810
+you there? Yeah. Sorry. Sorry.
+
+16
+00:03:36,854 --> 00:03:39,061
+What was your question? Sorry.
+
+17
+00:03:39,062 --> 00:03:41,129
+I was saying that, uhm, it is, uh,
+
+18
+00:03:41,140 --> 00:03:43,315
+kind of a spring season for you, right?
+
+19
+00:03:43,785 --> 00:03:46,354
+Yes. Yes. Awesome. But obviously,
+
+20
+00:03:46,355 --> 00:03:48,540
+uh, Australia is completely the reverse.
+
+21
+00:03:48,541 --> 00:03:51,041
+Um, so yeah,
+
+22
+00:03:51,042 --> 00:03:53,243
+Easter holiday. Yeah.
+
+23
+00:03:53,244 --> 00:03:55,535
+Yeah. Yeah. I mean, we do have Easter holiday,
+
+24
+00:03:55,536 --> 00:03:59,353
+but we have like, uh, it is going to be like winter.
+
+25
+00:04:00,353 --> 00:04:02,596
+It is. It is very, very cold here.
+
+26
+00:04:03,612 --> 00:04:06,606
+That, that, that, that sounds very strange to us.
+
+27
+00:04:07,606 --> 00:04:09,902
+Yeah. I mean, your summer is our winter, basically.
+
+28
+00:04:09,903 --> 00:04:12,743
+That's how it works. But it is what it is,
+
+29
+00:04:13,225 --> 00:04:17,782
+you know, can't, can't change much. I think Ali is also
+
+30
+00:04:17,783 --> 00:04:20,128
+joining us as well, probably.
+
+31
+00:04:21,034 --> 00:04:25,884
+OK, well, so, so, so, so this is going to be quite quick because
+
+32
+00:04:26,204 --> 00:04:29,691
+what, what if I share my screen?
+
+33
+00:04:29,692 --> 00:04:32,734
+So, uhm,
+
+34
+00:04:32,745 --> 00:04:37,467
+essentially, what I need from you is,
+
+35
+00:04:37,468 --> 00:04:40,356
+uhm, so, so, so you know that,
+
+36
+00:04:40,357 --> 00:04:42,616
+uhm, we've got, uhm,
+
+37
+00:04:42,626 --> 00:04:44,971
+CRM.naughty.ai as,
+
+38
+00:04:44,972 --> 00:04:49,485
+uhm, when you visit, and this is where you access
+
+39
+00:04:49,710 --> 00:04:52,651
+the Go High Level CRM system.
+
+40
+00:04:53,505 --> 00:04:57,710
+Got it, got it. So, what I need from you is,
+
+41
+00:04:57,711 --> 00:05:01,851
+uhm, a, uhm, a, uhm,
+
+42
+00:05:01,852 --> 00:05:05,077
+a domain name, a sub-domain name that you want to have,
+
+43
+00:05:06,239 --> 00:05:11,496
+where your clients will go and see this interface.
+
+44
+00:05:12,496 --> 00:05:16,249
+So, what is the difference between, uhm, between this and,
+
+45
+00:05:16,250 --> 00:05:18,275
+uhm, so,
+
+46
+00:05:18,276 --> 00:05:20,856
+so, so this is, uhm, basically,
+
+47
+00:05:21,443 --> 00:05:23,479
+kind of, uh, what we call it,
+
+48
+00:05:23,480 --> 00:05:25,713
+uhm, this is a CRM, basically,
+
+49
+00:05:25,714 --> 00:05:27,830
+that you were talking about. Okay,
+
+50
+00:05:27,831 --> 00:05:30,485
+so, so, so this is a CRM system.
+
+51
+00:05:30,486 --> 00:05:33,246
+And all the contact information,
+
+52
+00:05:33,247 --> 00:05:36,163
+uhm, is on here,
+
+53
+00:05:36,164 --> 00:05:38,907
+is on GoHighLevel. Okay,
+
+54
+00:05:39,106 --> 00:05:43,240
+so, so what you see here is just the skin,
+
+55
+00:05:43,241 --> 00:05:47,489
+or an API, inside of integration into GoHighLevel.
+
+56
+00:05:48,489 --> 00:05:53,053
+Okay, so the benefit of this is that you
+
+57
+00:05:53,054 --> 00:05:58,571
+can create unlimited number of sub-accounts so
+
+58
+00:05:58,572 --> 00:06:01,392
+if I go back to here.
+
+59
+00:06:01,679 --> 00:06:08,056
+So, at the moment, you are a user of crm.noti.ai.
+
+60
+00:06:09,056 --> 00:06:11,424
+Yes? So, you log here and you can.
+
+61
+00:06:11,425 --> 00:06:16,004
+You can your information. What we can create going forwards is,
+
+62
+00:06:16,005 --> 00:06:19,085
+for example, uhm,
+
+63
+00:06:19,096 --> 00:06:19,523
+you can have
+
+64
+00:06:27,504 --> 00:06:30,198
+crm.thealternet.io,
+
+65
+00:06:30,504 --> 00:06:34,975
+then we can create this part for you.
+
+66
+00:06:35,142 --> 00:06:37,247
+So, if you have your,
+
+67
+00:06:37,808 --> 00:06:42,667
+your marketing client okay then you can create a sub account
+
+68
+00:06:42,668 --> 00:06:45,688
+for your marketing client okay, as a,
+
+69
+00:06:46,289 --> 00:06:49,198
+either as a, uh,
+
+70
+00:06:49,209 --> 00:06:51,427
+one second, as a, uhm,
+
+71
+00:06:51,437 --> 00:06:54,070
+user or as an admin.
+
+72
+00:06:54,393 --> 00:06:57,707
+So, if you create, so, the, the marketing client says,
+
+73
+00:06:57,708 --> 00:07:00,021
+uhm, to, to you, Thank you. Uhm,
+
+74
+00:07:00,043 --> 00:07:03,645
+Saeed, I want to be able to resell your CRM system.
+
+75
+00:07:03,874 --> 00:07:06,568
+You can say to the marketing company,
+
+76
+00:07:06,935 --> 00:07:10,237
+Sure, I can create a sub-account for you,
+
+77
+00:07:10,561 --> 00:07:14,463
+which may be called, uhm,
+
+78
+00:07:14,464 --> 00:07:19,300
+crm.com OneMarketingVision.com And
+
+79
+00:07:19,743 --> 00:07:24,431
+that, that will give the marketing agency the ability
+
+80
+00:07:24,432 --> 00:07:27,434
+to create more sub-accounts. Okay,
+
+81
+00:07:27,472 --> 00:07:31,819
+either as a user or as an admin.
+
+82
+00:07:31,820 --> 00:07:33,993
+If they create one as an admin,
+
+83
+00:07:34,389 --> 00:07:40,211
+then that admin can create further sub-accounts
+
+84
+00:07:40,212 --> 00:07:43,975
+as a user, as an admin, and you can just keep going on and
+
+85
+00:07:43,976 --> 00:07:46,614
+on and on. Okay,
+
+86
+00:07:46,615 --> 00:07:49,407
+so, so it is, it is like a game. It's like a multi-level,
+
+87
+00:07:49,408 --> 00:07:51,987
+basically, kind of thing. Correct.
+
+88
+00:07:52,138 --> 00:07:55,420
+But what will happen to the phone calls?
+
+89
+00:07:56,947 --> 00:08:00,475
+So, okay, so, this,
+
+90
+00:08:00,541 --> 00:08:02,870
+we just provide the,
+
+91
+00:08:02,871 --> 00:08:05,328
+uhm, the CRM system,
+
+92
+00:08:05,329 --> 00:08:08,593
+so this is not related to the phone calls at the moment.
+
+93
+00:08:09,601 --> 00:08:11,707
+Okay? Of course,
+
+94
+00:08:12,064 --> 00:08:17,614
+you can link a retail phone number into
+
+95
+00:08:17,747 --> 00:08:22,997
+the system so that when
+
+96
+00:08:23,124 --> 00:08:27,007
+the calls come in, the contacts will be added here.
+
+97
+00:08:27,666 --> 00:08:30,333
+Because this is just Go High Level. So,
+
+98
+00:08:30,502 --> 00:08:33,883
+you can still do what you used to do.
+
+99
+00:08:33,884 --> 00:08:37,988
+The clients will see the all the contacts coming in here.
+
+100
+00:08:38,629 --> 00:08:41,262
+The only difference is they don't know it's Go High Level.
+
+101
+00:08:41,359 --> 00:08:43,966
+That's the only difference. Okay.
+
+102
+00:08:44,202 --> 00:08:46,265
+But, but will they, when you say that contacts and conversations and pipelines,
+
+103
+00:08:46,266 --> 00:08:50,643
+uhm,
+
+104
+00:08:50,644 --> 00:08:55,168
+will it, will it show them the conversation that happened on their
+
+105
+00:08:55,169 --> 00:08:58,058
+account? Yes. Or,
+
+106
+00:08:58,059 --> 00:09:01,886
+or like, uhm, what kind of conversation that they will see?
+
+107
+00:09:01,887 --> 00:09:06,570
+Thank you. So it's whatever conversations are
+
+108
+00:09:06,571 --> 00:09:08,772
+happening here is what they will see.
+
+109
+00:09:08,773 --> 00:09:11,571
+So whatever's happening on GoHighLevel,
+
+110
+00:09:11,763 --> 00:09:15,153
+they will see it in the system.
+
+111
+00:09:16,807 --> 00:09:19,126
+So whatever conversation.
+
+112
+00:09:19,127 --> 00:09:24,299
+That you can see here. It's going to be reflected here
+
+113
+00:09:24,551 --> 00:09:27,690
+because we've just done an API wrapper for GoHighLevel.
+
+114
+00:09:28,690 --> 00:09:30,731
+OK. But,
+
+115
+00:09:30,738 --> 00:09:32,990
+but ideally, I mean,
+
+116
+00:09:32,991 --> 00:09:37,985
+what. What is more relevant for our multilevel
+
+117
+00:09:37,986 --> 00:09:43,008
+kind of business is that if we can have a
+
+118
+00:09:43,009 --> 00:09:47,870
+provision where we can add the phone
+
+119
+00:09:47,871 --> 00:09:49,992
+calls as well.
+
+120
+00:09:49,993 --> 00:09:54,577
+I mean, the part where customers are getting
+
+121
+00:09:54,578 --> 00:09:59,160
+phone calls and having conversation and LLMs and all those things.
+
+122
+00:09:59,591 --> 00:10:02,265
+It is handed by. So,
+
+123
+00:10:02,266 --> 00:10:04,364
+so, so, so, so, so, so,
+
+124
+00:10:04,365 --> 00:10:07,165
+so if you think about. GoHighLevel,
+
+125
+00:10:07,166 --> 00:10:11,051
+uhm, GoHighLevel does not provide the core transcript.
+
+126
+00:10:11,159 --> 00:10:13,377
+We've done it on an NA10,
+
+127
+00:10:13,378 --> 00:10:15,775
+right? Yeah.
+
+128
+00:10:16,160 --> 00:10:20,061
+So, so, when you set up a new sub-account,
+
+129
+00:10:20,393 --> 00:10:25,536
+you, for a client, you need to set up all the NA10
+
+130
+00:10:25,537 --> 00:10:28,311
+scripts to do the transcription.
+
+131
+00:10:28,312 --> 00:10:33,311
+Mhm.
+
+132
+00:10:34,259 --> 00:10:38,227
+So, so, so, so, let's not mix two things together.
+
+133
+00:10:38,228 --> 00:10:42,972
+What we have here is a replicate
+
+134
+00:10:42,973 --> 00:10:45,823
+or a simplified version of GoHighLevel,
+
+135
+00:10:47,393 --> 00:10:52,622
+which allows you to resell and allows your reseller
+
+136
+00:10:52,623 --> 00:10:55,076
+to resell. And that's unlimited.
+
+137
+00:10:55,435 --> 00:10:59,373
+That's what we've created here. What you're talking about,
+
+138
+00:10:59,946 --> 00:11:02,188
+GoHighLevel itself doesn't provide.
+
+139
+00:11:03,188 --> 00:11:05,952
+But, uh, what they are, uh,
+
+140
+00:11:05,963 --> 00:11:09,503
+selling over here, so what is the purpose of this thing?
+
+141
+00:11:09,504 --> 00:11:12,648
+So, uhm,
+
+142
+00:11:12,659 --> 00:11:17,223
+so is it, is there a separation between the different accounts?
+
+143
+00:11:17,702 --> 00:11:21,041
+So, say, for example, this is, say, this is a Sonti account,
+
+144
+00:11:21,466 --> 00:11:26,756
+just for, for example, but if there is a
+
+145
+00:11:26,757 --> 00:11:29,091
+Sonti one, for example, right?
+
+146
+00:11:29,092 --> 00:11:31,218
+Yeah. Okay. So, so again, okay.
+
+147
+00:11:31,219 --> 00:11:33,692
+So you are using crm.noti.ai,
+
+148
+00:11:33,693 --> 00:11:37,584
+right? Okay.
+
+149
+00:11:37,585 --> 00:11:40,714
+To access all the CRM information.
+
+150
+00:11:40,715 --> 00:11:44,299
+Sure.
+
+151
+00:11:44,300 --> 00:11:47,396
+Yeah. So you said you,
+
+152
+00:11:47,397 --> 00:11:52,083
+you, you've got a client, a marketing agency who may be interested in
+
+153
+00:11:52,084 --> 00:11:54,204
+reselling your services, right?
+
+154
+00:11:55,204 --> 00:11:59,159
+Okay. Okay. You don't want to give that marketing agency,
+
+155
+00:11:59,282 --> 00:12:02,102
+you don't want to say to the marketing agency, by the way,
+
+156
+00:12:02,289 --> 00:12:07,088
+go to crm.noti.ai to create sub-accounts.
+
+157
+00:12:08,088 --> 00:12:12,833
+Because then that marketing agency will come to Noti
+
+158
+00:12:12,834 --> 00:12:14,848
+straight away. Yeah.
+
+159
+00:12:14,849 --> 00:12:17,268
+And then, yeah, that defeats the purpose.
+
+160
+00:12:17,269 --> 00:12:23,234
+Yeah. Yeah. So, what we can create for you is crm.noti.ai.
+
+161
+00:12:23,235 --> 00:12:25,559
+ultimate.io.com. So,
+
+162
+00:12:25,560 --> 00:12:32,166
+you can say to the marketing agency, come to crm.ultimate.io.com
+
+163
+00:12:32,611 --> 00:12:36,227
+and you will see this.
+
+164
+00:12:37,227 --> 00:12:40,405
+Right? So, for the marketing agency,
+
+165
+00:12:40,406 --> 00:12:45,308
+they have their own CRM system and they don't know it's knotty.
+
+166
+00:12:46,308 --> 00:12:48,381
+Yeah? So, with white labels,
+
+167
+00:12:48,382 --> 00:12:53,040
+you can go high level to become your domain name and
+
+168
+00:12:53,041 --> 00:12:56,432
+you didn't have to pay a penny more. Okay,
+
+169
+00:12:56,433 --> 00:12:59,738
+uhm.
+
+170
+00:12:59,749 --> 00:13:03,193
+But I'm just, uhm. Thinking in terms of,
+
+171
+00:13:03,194 --> 00:13:06,632
+uhm, because we're talking about two separate things now,
+
+172
+00:13:06,633 --> 00:13:09,307
+right? One is the phone system, right? Customers,
+
+173
+00:13:09,810 --> 00:13:12,741
+clients, uh, phone calls and all those kind of things,
+
+174
+00:13:13,083 --> 00:13:15,647
+right? That's, that's, that's one thing.
+
+175
+00:13:15,648 --> 00:13:20,776
+Uhm. The second part is the
+
+176
+00:13:20,777 --> 00:13:23,421
+client's, uhm,
+
+177
+00:13:23,431 --> 00:13:25,473
+CRM system. Yes.
+
+178
+00:13:25,474 --> 00:13:29,090
+Right. How we are going to,
+
+179
+00:13:30,537 --> 00:13:33,519
+you know, how, how we are making sure to talk the client.
+
+180
+00:13:33,520 --> 00:13:37,044
+They talk with each other. How this thing will happen.
+
+181
+00:13:37,873 --> 00:13:42,565
+Well, well, it, it's, it's driven by NA10,
+
+182
+00:13:42,566 --> 00:13:44,939
+which is what you have at the moment, right?
+
+183
+00:13:45,939 --> 00:13:49,165
+Yes, uhm,
+
+184
+00:13:49,186 --> 00:13:52,737
+so, but, but our customer,
+
+185
+00:13:52,738 --> 00:13:57,230
+they are getting, say, 100 calls in a day,
+
+186
+00:13:57,296 --> 00:13:59,504
+right? Yep. So,
+
+187
+00:13:59,714 --> 00:14:04,537
+how, how this thing will connect with
+
+188
+00:14:05,408 --> 00:14:11,109
+this sub-account? Uhm,
+
+189
+00:14:11,120 --> 00:14:13,418
+so, you will need to, well,
+
+190
+00:14:13,419 --> 00:14:15,913
+so, you will need to build an A,
+
+191
+00:14:15,914 --> 00:14:18,029
+an A10, like this,
+
+192
+00:14:19,374 --> 00:14:23,575
+to, to, uhm,
+
+193
+00:14:23,585 --> 00:14:25,653
+to send the information into the,
+
+194
+00:14:25,793 --> 00:14:29,853
+into the sub-account. And will we ever,
+
+195
+00:14:29,854 --> 00:14:33,015
+like, uhm, API access for the sub-account?
+
+196
+00:14:34,347 --> 00:14:36,571
+Well, you've got this, you,
+
+197
+00:14:36,572 --> 00:14:39,369
+you can access this, though. But,
+
+198
+00:14:39,370 --> 00:14:41,688
+but how do we know that, I mean,
+
+199
+00:14:41,689 --> 00:14:44,330
+because you can usually we connect with through an API,
+
+200
+00:14:44,463 --> 00:14:48,464
+right? So, so how do we,
+
+201
+00:14:48,465 --> 00:14:52,522
+uhm, connect these two things together?
+
+202
+00:14:52,523 --> 00:14:56,280
+I mean, this is the part that I'm, uhm,
+
+203
+00:14:56,291 --> 00:15:03,958
+I want to get my health around. Sorry,
+
+204
+00:15:03,959 --> 00:15:08,730
+okay, can you give me an example of where you're connecting via
+
+205
+00:15:08,731 --> 00:15:11,158
+an API? So,
+
+206
+00:15:11,159 --> 00:15:13,435
+say, for example, I mean, the scenario,
+
+207
+00:15:13,436 --> 00:15:15,706
+that I'm, uh, discussing is,
+
+208
+00:15:15,707 --> 00:15:18,579
+uhm, I got a client,
+
+209
+00:15:18,677 --> 00:15:22,893
+right, and they have their phones,
+
+210
+00:15:22,894 --> 00:15:25,548
+uh, they have, uhm,
+
+211
+00:15:25,559 --> 00:15:30,274
+like, a sub-account. They sell the phones to service,
+
+212
+00:15:31,090 --> 00:15:35,286
+right, an inbound voice agent to another,
+
+213
+00:15:35,291 --> 00:15:37,368
+another shop, for example,
+
+214
+00:15:37,369 --> 00:15:41,244
+right? Yeah. How this thing will,
+
+215
+00:15:41,245 --> 00:15:43,795
+uhm, will connect,
+
+216
+00:15:44,355 --> 00:15:46,501
+like, uh, well,
+
+217
+00:15:46,502 --> 00:15:48,932
+because, uhm,
+
+218
+00:15:48,943 --> 00:15:51,481
+this is a subaccount,
+
+219
+00:15:52,481 --> 00:15:57,194
+right? So, how, how, how they will talk with These are how we
+
+220
+00:15:57,375 --> 00:15:59,988
+connect end-to-end with.
+
+221
+00:15:59,989 --> 00:16:03,400
+Oh, uhm,
+
+222
+00:16:03,411 --> 00:16:06,577
+you can, so for you, you can still access,
+
+223
+00:16:07,633 --> 00:16:11,696
+you can still access, uhm,
+
+224
+00:16:11,706 --> 00:16:14,255
+GoHighLevel, so once you've created an account,
+
+225
+00:16:14,256 --> 00:16:17,684
+let, so let's say, uhm, you've got,
+
+226
+00:16:17,778 --> 00:16:20,659
+your client is called abc.com,
+
+227
+00:16:20,839 --> 00:16:23,879
+okay? Uhm, so you,
+
+228
+00:16:24,443 --> 00:16:27,867
+through this system, you'll create a subaccount called abc.com,
+
+229
+00:16:28,122 --> 00:16:30,384
+once you've created that, that account,
+
+230
+00:16:30,553 --> 00:16:33,434
+you can still access it through Go high-level,
+
+231
+00:16:33,517 --> 00:16:36,227
+okay, through crm.noti.ai,
+
+232
+00:16:36,535 --> 00:16:40,401
+and you can still, uhm,
+
+233
+00:16:40,412 --> 00:16:44,272
+create a, uhm,
+
+234
+00:16:44,282 --> 00:16:48,228
+an API key, and then you can still connect it up like you would
+
+235
+00:16:48,229 --> 00:16:51,467
+now. So that doesn't change.
+
+236
+00:16:52,467 --> 00:16:55,780
+But, uhm, but how do we differentiate,
+
+237
+00:16:55,781 --> 00:16:58,099
+I mean, but these are just the conversations,
+
+238
+00:16:58,100 --> 00:17:01,069
+right? But how do we, uhm,
+
+239
+00:17:01,080 --> 00:17:05,918
+differentiate, that this is a sub-account,
+
+240
+00:17:06,478 --> 00:17:08,672
+or sub-to-sub-account kind of thing,
+
+241
+00:17:08,673 --> 00:17:14,478
+right? So every sub-account will
+
+242
+00:17:14,479 --> 00:17:18,178
+have their own API integration.
+
+243
+00:17:18,179 --> 00:17:22,902
+So the ultimate .com API
+
+244
+00:17:22,903 --> 00:17:27,242
+key will be different to abc.com API key,
+
+245
+00:17:27,243 --> 00:17:32,154
+so it'll be separate. Okay,
+
+246
+00:17:32,155 --> 00:17:34,258
+so it means,
+
+247
+00:17:34,259 --> 00:17:36,428
+that, uhm,
+
+248
+00:17:36,439 --> 00:17:38,635
+but we, but obviously, like, uhm,
+
+249
+00:17:38,646 --> 00:17:42,186
+a bit in our conversation with Avi earlier as well.
+
+250
+00:17:42,187 --> 00:17:44,239
+Uhm, sorry,
+
+251
+00:17:44,240 --> 00:17:46,462
+sorry, conversation with who, sorry?
+
+252
+00:17:46,463 --> 00:17:48,531
+Uh, Avi, uhm,
+
+253
+00:17:48,541 --> 00:17:51,591
+oh yeah, yes, yes, earlier. Uhm,
+
+254
+00:17:51,602 --> 00:17:53,606
+that, uh, uh,
+
+255
+00:17:53,617 --> 00:17:57,077
+Avi was going to create, uhm,
+
+256
+00:17:57,078 --> 00:18:00,335
+uhm, Nova Agents on, on Naughty,
+
+257
+00:18:00,336 --> 00:18:05,026
+uh, platform. Yes. So that we can ditch completely,
+
+258
+00:18:05,027 --> 00:18:09,170
+uh, retail, right? Yes. Because retail is expensive.
+
+259
+00:18:09,456 --> 00:18:11,616
+Yes. Right. So,
+
+260
+00:18:11,617 --> 00:18:15,823
+uhm, how this thing will connect with Naughty then?
+
+261
+00:18:15,824 --> 00:18:18,809
+Because Naughty, uhm, uh, the way that you,
+
+262
+00:18:18,810 --> 00:18:22,237
+that Naughty is designed is,
+
+263
+00:18:22,238 --> 00:18:24,919
+uh, I mean,
+
+264
+00:18:24,920 --> 00:18:27,515
+Naughty is designed is not, uh,
+
+265
+00:18:27,526 --> 00:18:30,591
+programmatically. It is like, uhm,
+
+266
+00:18:30,592 --> 00:18:33,103
+uhm, through the user interface.
+
+267
+00:18:34,019 --> 00:18:38,567
+So, so how do we connect this thing?
+
+268
+00:18:38,568 --> 00:18:41,664
+With Naughty's platform?
+
+269
+00:18:43,159 --> 00:18:45,237
+Yeah, well, so, because,
+
+270
+00:18:45,238 --> 00:18:48,031
+uhm, so, so this, see, okay,
+
+271
+00:18:48,032 --> 00:18:51,094
+uhm, So,
+
+272
+00:18:51,095 --> 00:18:54,474
+This CRM system was designed as part of Naughty,
+
+273
+00:18:54,475 --> 00:18:56,570
+so, uhm,
+
+274
+00:18:56,580 --> 00:19:01,112
+we can integrate the information from Naughty
+
+275
+00:19:01,113 --> 00:19:05,750
+into this interface a lot easier than we can integrate,
+
+276
+00:19:05,751 --> 00:19:10,254
+uhm, Thank you. Thank you. Outside of Naughty,
+
+277
+00:19:10,491 --> 00:19:15,539
+so, uhm, we, we can do something internally
+
+278
+00:19:15,840 --> 00:19:20,552
+to, to transfer the information from Naughty to
+
+279
+00:19:20,553 --> 00:19:24,439
+this CRM system. But,
+
+280
+00:19:24,440 --> 00:19:26,499
+but, but, but, but, but Saeed,
+
+281
+00:19:26,633 --> 00:19:31,151
+I, I, I think the, the slight misunderstanding that you have is the
+
+282
+00:19:31,152 --> 00:19:35,765
+reason why we created this was to give resellers,
+
+283
+00:19:36,592 --> 00:19:41,656
+like yourself, or, or A.T., agency owners like yourself the ability
+
+284
+00:19:41,994 --> 00:19:45,850
+to, uhm,
+
+285
+00:19:45,861 --> 00:19:47,882
+maybe, is that Saeed joining, no it's Ali
+
+286
+00:19:47,883 --> 00:19:50,379
+<v Syed A Bilgrami>joining, yeah. So,
+
+287
+00:19:50,599 --> 00:19:55,682
+so the reason why we've created this is to give you as the agency
+
+288
+00:19:55,683 --> 00:19:59,840
+owner the ability to resell CRM system,
+
+289
+00:19:59,841 --> 00:20:03,502
+uhm, to your customers.
+
+290
+00:20:04,122 --> 00:20:09,228
+And, it also means that you can offer something that
+
+291
+00:20:09,710 --> 00:20:13,217
+very few of your customers and your competitors can do efficiently.
+
+292
+00:20:14,217 --> 00:20:17,486
+<v Chao liu>So, so, so, your point about,
+
+293
+00:20:17,487 --> 00:20:20,514
+uhm, integration with phone numbers,
+
+294
+00:20:20,515 --> 00:20:22,594
+uhm,
+
+295
+00:20:22,595 --> 00:20:27,291
+of course it's valid, but that wasn't
+
+296
+00:20:27,292 --> 00:20:29,697
+the purpose of creating the CRM system.
+
+297
+00:20:30,089 --> 00:20:35,389
+That, this is to, the reason why we created this was
+
+298
+00:20:35,390 --> 00:20:38,679
+to give you additional firepower so you can operate.
+
+299
+00:20:38,680 --> 00:20:41,866
+that your competitors don't.
+
+300
+00:20:42,866 --> 00:20:45,483
+But then, uhm, because ideally,
+
+301
+00:20:45,484 --> 00:20:47,850
+uhm, uhm, earlier, I think,
+
+302
+00:20:47,851 --> 00:20:50,271
+uhm, uhm,
+
+303
+00:20:50,281 --> 00:20:52,957
+what I'm just, uh, just to recap for you,
+
+304
+00:20:53,321 --> 00:20:56,082
+what, uhm, Chao was saying is that,
+
+305
+00:20:56,083 --> 00:21:00,241
+uhm, now we can have unlimited,
+
+306
+00:21:00,242 --> 00:21:05,689
+uhm, admin accounts for our sub-resellers,
+
+307
+00:21:06,352 --> 00:21:09,400
+right? And, uh,
+
+308
+00:21:09,411 --> 00:21:12,010
+but it is only for the CRM,
+
+309
+00:21:12,186 --> 00:21:15,828
+right? It is not for, uh, for the phone calls and all those things.
+
+310
+00:21:16,195 --> 00:21:18,419
+It is, it's still a separate,
+
+311
+00:21:18,520 --> 00:21:21,351
+separate thing. Ah,
+
+312
+00:21:21,399 --> 00:21:23,406
+so, so Ali, so it's your question.
+
+313
+00:21:23,407 --> 00:21:28,447
+You want to have Naughty Dashboard
+
+314
+00:21:28,728 --> 00:21:31,375
+to be white-labeled as well for your resellers.
+
+315
+00:21:31,376 --> 00:21:34,501
+Uh, yeah.
+
+316
+00:21:35,401 --> 00:21:38,395
+So, so what I mean is that the moment uh,
+
+317
+00:21:38,396 --> 00:21:40,494
+uh, we've got,
+
+318
+00:21:40,495 --> 00:21:45,235
+for example, so this is a white label for one
+
+319
+00:21:45,236 --> 00:21:48,970
+of the resellers. So did you want this for your resellers?
+
+320
+00:21:49,356 --> 00:21:54,056
+Yes, it's like, like we are getting the same service
+
+321
+00:21:54,219 --> 00:21:57,362
+from your white label for the Automate.io,
+
+322
+00:21:58,111 --> 00:22:02,449
+right? So if a sub-reseller,
+
+323
+00:22:02,450 --> 00:22:07,462
+uh, wants, uh, wants to sell voice agents on
+
+324
+00:22:07,463 --> 00:22:10,724
+his own, he can white label,
+
+325
+00:22:10,877 --> 00:22:13,968
+but back, backend services will be from,
+
+326
+00:22:13,969 --> 00:22:17,717
+uh, Automate and the Noti.
+
+327
+00:22:17,718 --> 00:22:20,943
+Yeah, okay, that part,
+
+328
+00:22:20,944 --> 00:22:23,406
+uhm,
+
+329
+00:22:23,427 --> 00:22:28,777
+that part you will need to ask Avi on
+
+330
+00:22:29,966 --> 00:22:33,802
+the, the, uh, the solution.
+
+331
+00:22:33,803 --> 00:22:35,956
+Uhm, because,
+
+332
+00:22:35,957 --> 00:22:38,292
+uhm, so my,
+
+333
+00:22:38,293 --> 00:22:40,744
+so, so what I've created,
+
+334
+00:22:41,767 --> 00:22:45,217
+what, okay, so, so, so there's two challenges for you guys,
+
+335
+00:22:45,218 --> 00:22:49,855
+okay? One is that you are competing against a
+
+336
+00:22:49,856 --> 00:22:52,101
+lot of other voice AI agency owners.
+
+337
+00:22:52,757 --> 00:22:55,417
+Yes. Right? So,
+
+338
+00:22:55,593 --> 00:22:59,892
+how can you give yourself an advantage?
+
+339
+00:22:59,893 --> 00:23:04,292
+With what I've created here,
+
+340
+00:23:05,491 --> 00:23:07,940
+the advantage is, uhm,
+
+341
+00:23:07,951 --> 00:23:10,563
+you can say to your customers, okay,
+
+342
+00:23:10,564 --> 00:23:12,876
+uhm,
+
+343
+00:23:12,887 --> 00:23:15,193
+that, let me, okay, so,
+
+344
+00:23:15,794 --> 00:23:18,078
+at, at the moment, you are offering,
+
+345
+00:23:18,079 --> 00:23:20,853
+uh, AI Voice, okay?
+
+346
+00:23:21,145 --> 00:23:23,344
+And you're, and, and you can say,
+
+347
+00:23:23,345 --> 00:23:25,460
+uhm, and, and,
+
+348
+00:23:25,461 --> 00:23:28,860
+the difference between that you have between you and the cust- that,
+
+349
+00:23:28,927 --> 00:23:31,569
+some of your competitors is that you've got a dashboard.
+
+350
+00:23:33,298 --> 00:23:35,894
+Okay? Okay,
+
+351
+00:23:35,895 --> 00:23:39,204
+so, so, when customers ask you,
+
+352
+00:23:39,632 --> 00:23:42,132
+why should I use the ultimate dashboard?
+
+353
+00:23:42,133 --> 00:23:45,064
+.io versus some of your, your competitors,
+
+354
+00:23:45,065 --> 00:23:49,713
+you can say, look, we're very experienced, we build great AI
+
+355
+00:23:49,714 --> 00:23:54,629
+voice, and we have a dashboard so you can see exactly what,
+
+356
+00:23:54,630 --> 00:23:57,660
+uhm, the calls are,
+
+357
+00:23:57,804 --> 00:24:00,558
+and, uhm. you can, uhm,
+
+358
+00:24:00,568 --> 00:24:03,031
+look at the transcriptions, uhm,
+
+359
+00:24:03,042 --> 00:24:06,572
+so, so we've got a dashboard. Some,
+
+360
+00:24:06,573 --> 00:24:08,581
+some of your competitors will have the same,
+
+361
+00:24:08,646 --> 00:24:11,417
+some of your competitors won't have this,
+
+362
+00:24:11,579 --> 00:24:14,292
+okay? What I've built here,
+
+363
+00:24:14,293 --> 00:24:17,561
+is you can now say to your customers,
+
+364
+00:24:17,665 --> 00:24:20,334
+we've got a dashboard for, for all the phone calls,
+
+365
+00:24:20,672 --> 00:24:23,415
+but you also have a,
+
+366
+00:24:23,924 --> 00:24:26,357
+we can also give you a CRM system.
+
+367
+00:24:26,358 --> 00:24:29,171
+As well.
+
+368
+00:24:29,857 --> 00:24:32,196
+So, with a CRM system,
+
+369
+00:24:32,197 --> 00:24:34,809
+you can then to do, then you can do,
+
+370
+00:24:34,810 --> 00:24:37,446
+uhm, retargeting.
+
+371
+00:24:38,446 --> 00:24:41,414
+You can do marketing.
+
+372
+00:24:41,415 --> 00:24:44,175
+You can do pipeline.
+
+373
+00:24:45,626 --> 00:24:49,762
+You can monitor conversation.
+
+374
+00:24:50,762 --> 00:24:55,325
+Okay, so, so instead of just having one dashboard now,
+
+375
+00:24:55,326 --> 00:25:00,102
+you've got another retargeting system. There's reason why clients should use
+
+376
+00:25:00,103 --> 00:25:04,766
+the ultimate .io because you can do all of them because
+
+377
+00:25:04,767 --> 00:25:08,042
+it's via the Go high-level system. And,
+
+378
+00:25:08,043 --> 00:25:10,925
+uhm, and what, but ideally,
+
+379
+00:25:10,926 --> 00:25:15,436
+ideally, ideally they should be kind of
+
+380
+00:25:15,437 --> 00:25:21,594
+integrated. Uhm,
+
+381
+00:25:21,604 --> 00:25:26,669
+well, well, yeah, so so so so if you look at your current setup,
+
+382
+00:25:26,670 --> 00:25:28,780
+OK? So,
+
+383
+00:25:28,781 --> 00:25:34,074
+your current setup, so you have a go-high-level,
+
+384
+00:25:34,075 --> 00:25:36,942
+uhm,
+
+385
+00:25:36,953 --> 00:25:39,362
+sub-account. Hmm.
+
+386
+00:25:39,363 --> 00:25:41,799
+So at the moment,
+
+387
+00:25:41,800 --> 00:25:43,893
+you've got a, a go-high-level sub-account.
+
+388
+00:25:43,894 --> 00:25:48,830
+You are using, uhm,
+
+389
+00:25:48,831 --> 00:25:51,399
+NA10, which will,
+
+390
+00:25:51,400 --> 00:25:54,928
+uhm,
+
+391
+00:25:54,939 --> 00:25:57,136
+which is linked to retail.
+
+392
+00:25:58,136 --> 00:26:00,135
+So, let me, sorry. Okay. So, at the moment, what's happening is, ah, you
+
+393
+00:26:00,136 --> 00:26:02,690
+get a phone call. The phone call goes to retail.
+
+394
+00:26:03,074 --> 00:26:07,127
+And then you're using NA10 to update your go-high-level sub-account.
+
+395
+00:26:08,127 --> 00:26:10,588
+Yes. Okay. So,
+
+396
+00:26:11,263 --> 00:26:14,818
+if, so, what you're, what you're doing here is the same thing.
+
+397
+00:26:14,819 --> 00:26:16,900
+So, this CRM system is this.
+
+398
+00:26:17,672 --> 00:26:20,995
+So, in order to get, to do the transcription,
+
+399
+00:26:21,287 --> 00:26:24,489
+you will still need to do this. This doesn't change.
+
+400
+00:26:24,490 --> 00:26:27,037
+You still need to do this, like before.
+
+401
+00:26:27,391 --> 00:26:29,981
+This is, this is where you are at the moment.
+
+402
+00:26:30,367 --> 00:26:34,386
+You've got a GoHighLevel subaccount. In order to get the core transcriptions,
+
+403
+00:26:34,665 --> 00:26:39,250
+you need to use NA10 to capture the retail information
+
+404
+00:26:39,475 --> 00:26:41,706
+and then place it into the GoHighLevel subaccount.
+
+405
+00:26:42,660 --> 00:26:46,142
+Here, you're just doing the same thing. So this part doesn't change.
+
+406
+00:26:47,480 --> 00:26:52,273
+But the problem with this approach is that we can't scale it,
+
+407
+00:26:52,310 --> 00:26:54,587
+right? I mean, if you, If, for example,
+
+408
+00:26:55,744 --> 00:26:58,557
+if, I mean, it is,
+
+409
+00:26:58,950 --> 00:27:02,897
+it can't be scaled for a sub-agency,
+
+410
+00:27:03,663 --> 00:27:08,276
+right? Because if, for example, if there is another agency under
+
+411
+00:27:08,277 --> 00:27:11,587
+us and they, uhm, say they have like 10,
+
+412
+00:27:11,588 --> 00:27:14,263
+20, 30... of their customers,
+
+413
+00:27:14,264 --> 00:27:16,396
+uhm,
+
+414
+00:27:16,406 --> 00:27:20,570
+ideally, if you are connected through Naughty for everything,
+
+415
+00:27:20,571 --> 00:27:23,029
+which is, which is the plan moving forward,
+
+416
+00:27:23,390 --> 00:27:25,982
+right? Uhm,
+
+417
+00:27:25,993 --> 00:27:31,089
+then ideally, all of this, we should not be going through Any10
+
+418
+00:27:31,090 --> 00:27:36,014
+or Retail, because we are going through Naughty for everything.
+
+419
+00:27:37,176 --> 00:27:39,276
+Yeah, I, and so, so, so I,
+
+420
+00:27:39,277 --> 00:27:41,995
+I hear you, and I think this is where,
+
+421
+00:27:41,996 --> 00:27:44,884
+uhm, we can develop too.
+
+422
+00:27:44,885 --> 00:27:49,607
+Uhm, so, so I think that
+
+423
+00:27:49,608 --> 00:27:52,035
+we, we can,
+
+424
+00:27:52,309 --> 00:27:55,885
+we can develop as fast as you can grow.
+
+425
+00:27:56,233 --> 00:27:59,371
+So, what I mean by that is, at the moment,
+
+426
+00:27:59,506 --> 00:28:03,221
+we've come up with this solution. Which means that you can,
+
+427
+00:28:03,995 --> 00:28:06,601
+theoretically, you can do this,
+
+428
+00:28:06,831 --> 00:28:09,118
+okay. But, I agree,
+
+429
+00:28:09,263 --> 00:28:14,031
+there are more manual setup
+
+430
+00:28:14,032 --> 00:28:17,044
+if you want to support the, the voice transcription.
+
+431
+00:28:17,045 --> 00:28:20,530
+However, uhm,
+
+432
+00:28:20,540 --> 00:28:25,124
+as you grow, and as the requirements makes
+
+433
+00:28:25,125 --> 00:28:27,653
+it, we, we can do that.
+
+434
+00:28:27,702 --> 00:28:31,181
+But, just remember, no one is doing this at the moment.
+
+435
+00:28:31,412 --> 00:28:33,629
+There's no one in GoHighLevel does this. So,
+
+436
+00:28:34,604 --> 00:28:37,958
+we are pioneers in, in this concept.
+
+437
+00:28:38,486 --> 00:28:42,988
+And therefore, it's not as automated as you
+
+438
+00:28:42,989 --> 00:28:46,235
+would like at the moment, but, uhm,
+
+439
+00:28:46,246 --> 00:28:49,269
+we are innovating here. We're giving,
+
+440
+00:28:49,270 --> 00:28:53,775
+agencies like yourselves the ability to have a multi-level,
+
+441
+00:28:53,776 --> 00:28:56,601
+uhm, selling approach.
+
+442
+00:28:57,018 --> 00:29:00,057
+And we're giving agencies like yourself,
+
+443
+00:29:00,058 --> 00:29:05,284
+uhm, the ability to have unlimited sub-accounts.
+
+444
+00:29:05,285 --> 00:29:08,853
+At the moment, but I do hear you,
+
+445
+00:29:09,019 --> 00:29:11,678
+if we can wrap into this,
+
+446
+00:29:11,898 --> 00:29:14,635
+the, the NA10 stuff, the,
+
+447
+00:29:14,636 --> 00:29:17,269
+uhm, the retail stuff,
+
+448
+00:29:17,270 --> 00:29:19,868
+that'd be ideal. We're not there yet,
+
+449
+00:29:19,938 --> 00:29:22,376
+but certainly, that's where we want to get to.
+
+450
+00:29:23,252 --> 00:29:25,383
+But you have to remember, it's quite expensive,
+
+451
+00:29:25,608 --> 00:29:29,008
+because every time we do the postcode analysis,
+
+452
+00:29:29,244 --> 00:29:31,877
+we're using credit. So here,
+
+453
+00:29:32,038 --> 00:29:34,148
+I'm using, uh, OpenAI.
+
+454
+00:29:34,245 --> 00:29:36,942
+You may be using, I don't know, Kime or,
+
+455
+00:29:36,943 --> 00:29:41,986
+uh, Gemini,
+
+456
+00:29:42,466 --> 00:29:44,620
+or some of the free ones,
+
+457
+00:29:44,621 --> 00:29:47,350
+like Lama 3.5 or whatever.
+
+458
+00:29:47,648 --> 00:29:50,271
+But, you know, it requires processing.
+
+459
+00:29:50,378 --> 00:29:54,417
+So all of this, uhm, it, uhm, it there is cost to it,
+
+460
+00:29:54,418 --> 00:29:57,940
+and there is an infrastructure to build,
+
+461
+00:29:57,941 --> 00:30:00,328
+uhm, which Notty's looking to do, but we're not there yet.
+
+462
+00:30:00,329 --> 00:30:03,003
+Uh, but then again, no one else is doing this.
+
+463
+00:30:04,003 --> 00:30:07,236
+So,
+
+464
+00:30:08,236 --> 00:30:10,597
+OK, so, so it means that we can,
+
+465
+00:30:11,072 --> 00:30:13,335
+for example, we can sell it to our customer that,
+
+466
+00:30:13,336 --> 00:30:17,867
+OK, right now, not only we are giving you a voice for
+
+467
+00:30:17,868 --> 00:30:21,194
+X, Y, Z, it. If you pay a little bit extra,
+
+468
+00:30:21,195 --> 00:30:23,769
+we are also giving you a CRM,
+
+469
+00:30:24,380 --> 00:30:27,797
+right? And then, and then in the future,
+
+470
+00:30:27,798 --> 00:30:30,084
+if the demand grows, then we are,
+
+471
+00:30:30,085 --> 00:30:33,880
+then we can look into integrating all of this into one.
+
+472
+00:30:34,341 --> 00:30:36,648
+So, it's a so I think there's a big difference.
+
+473
+00:30:36,649 --> 00:30:39,489
+So, so if you are selling to an end user,
+
+474
+00:30:39,490 --> 00:30:41,696
+to a customer, to an accountant,
+
+475
+00:30:41,697 --> 00:30:43,807
+to a lawyer, to a plumber,
+
+476
+00:30:43,808 --> 00:30:48,467
+uhm, then we
+
+477
+00:30:48,848 --> 00:30:51,264
+are providing you with this solution.
+
+478
+00:30:51,265 --> 00:30:54,717
+Okay? This solution. Okay?
+
+479
+00:30:55,221 --> 00:30:58,972
+This is no difference to what you're doing at the moment.
+
+480
+00:30:59,972 --> 00:31:02,657
+Yeah, yeah, yeah. Of course. I mean, uhm,
+
+481
+00:31:02,668 --> 00:31:06,667
+yeah. So, so. So if you're selling to end users,
+
+482
+00:31:06,668 --> 00:31:09,492
+uhm.
+
+483
+00:31:09,503 --> 00:31:11,710
+Of course. Ideally, you, you,
+
+484
+00:31:11,711 --> 00:31:14,946
+you want to integrate. Uh, you want Naughty to do everything,
+
+485
+00:31:14,947 --> 00:31:18,769
+including the N8n stuff. But it,
+
+486
+00:31:18,770 --> 00:31:23,546
+it, what, what we have. here doesn't affect any of
+
+487
+00:31:23,547 --> 00:31:26,180
+your current, uh,
+
+488
+00:31:26,201 --> 00:31:30,755
+workflows. Okay. We've just given you an additional
+
+489
+00:31:30,756 --> 00:31:35,719
+reason why a customer should be using the Ultimate.io
+
+490
+00:31:35,856 --> 00:31:38,417
+compared to, uh, one of your competitors,
+
+491
+00:31:38,564 --> 00:31:43,066
+because you've got a CRM system and you've got a voice dashboard.
+
+492
+00:31:43,501 --> 00:31:47,853
+Okay. Um, whereas I do agree if you,
+
+493
+00:31:47,854 --> 00:31:52,922
+if people are starting to sell to agencies,
+
+494
+00:31:53,455 --> 00:31:58,055
+then that's different, because agencies will start to create their own
+
+495
+00:31:58,056 --> 00:32:01,099
+sub-accounts, because they will have their own customers,
+
+496
+00:32:01,749 --> 00:32:04,649
+and therefore, uhm,
+
+497
+00:32:04,650 --> 00:32:06,654
+then you will need to build,
+
+498
+00:32:06,655 --> 00:32:09,331
+uhm,
+
+499
+00:32:09,342 --> 00:32:14,427
+you will need to build this for
+
+500
+00:32:14,442 --> 00:32:18,056
+your, your, your reseller agencies,
+
+501
+00:32:18,057 --> 00:32:20,146
+this, this, uh,
+
+502
+00:32:20,157 --> 00:32:25,804
+process. which I agree can be a little bit manual,
+
+503
+00:32:26,545 --> 00:32:28,661
+but I, I, I think let's,
+
+504
+00:32:29,029 --> 00:32:31,849
+let, let's look at it once you, you get here,
+
+505
+00:32:32,036 --> 00:32:35,647
+because, uhm,
+
+506
+00:32:35,657 --> 00:32:39,141
+you know, uhm, to do 10 or 20 is okay,
+
+507
+00:32:39,243 --> 00:32:41,796
+but if you've got, you know, hundreds and hundreds,
+
+508
+00:32:42,122 --> 00:32:45,027
+then, of course, automated version will be better.
+
+509
+00:32:45,342 --> 00:32:49,196
+But don't forget, if you, if you have hundreds and hundreds of subaccounts,
+
+510
+00:32:49,618 --> 00:32:52,894
+you should be making a lot of money here.
+
+511
+00:32:53,894 --> 00:32:56,082
+Alina, what
+
+512
+00:32:56,083 --> 00:32:58,333
+<v Syed A Bilgrami>are your thoughts? Yes. That's why,
+
+513
+00:32:58,334 --> 00:33:01,655
+that's why, ah, I have been thinking to,
+
+514
+00:33:01,656 --> 00:33:04,935
+uh, target the agencies who,
+
+515
+00:33:04,936 --> 00:33:09,840
+who resell the services on our behalf and
+
+516
+00:33:09,841 --> 00:33:14,393
+they earn the money and we have a force to make sales.
+
+517
+00:33:14,394 --> 00:33:16,959
+So guys, let, let me show you this,
+
+518
+00:33:17,115 --> 00:33:18,877
+okay? Okay. Um,
+
+519
+00:33:34,476 --> 00:33:38,846
+<v Chao liu>Right, can you see this? Yep.
+
+520
+00:33:39,314 --> 00:33:42,172
+Okay. Can you see this?
+
+521
+00:33:43,172 --> 00:33:45,314
+Yes. Okay. They're,
+
+522
+00:33:45,315 --> 00:33:48,777
+they're all the same. Right. Okay.
+
+523
+00:33:50,096 --> 00:33:52,758
+They're, they're, they're all the same. Okay.
+
+524
+00:33:52,759 --> 00:33:57,301
+So one of our agencies is selling this seven and a half
+
+525
+00:33:57,302 --> 00:33:59,471
+thousand pounds to Thank you.
+
+526
+00:33:59,472 --> 00:34:03,080
+eight moxie agencies. Okay.
+
+527
+00:34:03,081 --> 00:34:05,304
+So they're getting the website,
+
+528
+00:34:06,060 --> 00:34:10,727
+they're getting, um,
+
+529
+00:34:10,738 --> 00:34:12,983
+the CRM system,
+
+530
+00:34:13,420 --> 00:34:18,436
+they're getting, they're getting Naughty, they're getting the
+
+531
+00:34:18,450 --> 00:34:20,536
+voice set up for them,
+
+532
+00:34:20,699 --> 00:34:24,243
+and they're paying seven and a half thousand pounds. So,
+
+533
+00:34:24,244 --> 00:34:26,781
+uh, is this a one-time payment or,
+
+534
+00:34:26,782 --> 00:34:28,962
+uh? Yeah,
+
+535
+00:34:28,963 --> 00:34:32,712
+so agencies are paying this in the UK,
+
+536
+00:34:32,985 --> 00:34:36,391
+seven and a half thousand pounds, one time for the set up,
+
+537
+00:34:36,824 --> 00:34:40,794
+and then every time they sell an additional voice,
+
+538
+00:34:41,036 --> 00:34:45,186
+there's a profit split between the agency and the reseller.
+
+539
+00:34:46,186 --> 00:34:49,226
+This is, I think this is a model I was talking about,
+
+540
+00:34:50,155 --> 00:34:52,724
+but how, how can we set up this?
+
+541
+00:34:53,724 --> 00:34:56,973
+Like,
+
+542
+00:34:56,974 --> 00:34:59,580
+are you going to, uh,
+
+543
+00:34:59,590 --> 00:35:02,129
+prepare these websites or other things,
+
+544
+00:35:02,130 --> 00:35:07,220
+or should we prepare the websites for the businesses?
+
+545
+00:35:07,383 --> 00:35:09,760
+Yeah, so, uhm, great question.
+
+546
+00:35:09,761 --> 00:35:12,515
+So,
+
+547
+00:35:12,516 --> 00:35:15,152
+if you want to have the same website,
+
+548
+00:35:15,373 --> 00:35:17,475
+or a very similar website,
+
+549
+00:35:17,476 --> 00:35:20,195
+uhm, we can support that,
+
+550
+00:35:20,544 --> 00:35:23,084
+okay? Uhm,
+
+551
+00:35:23,094 --> 00:35:27,673
+and, in essence, you don't just need to pay the hosting cost of,
+
+552
+00:35:27,728 --> 00:35:29,987
+of this website, and then you can have it.
+
+553
+00:35:30,244 --> 00:35:34,731
+Just, just let me, eh, let me clear one thing in my mind,
+
+554
+00:35:35,074 --> 00:35:37,291
+that it's something like same, we are,
+
+555
+00:35:37,292 --> 00:35:41,900
+eh, eh, eh, if we decide to sell the,
+
+556
+00:35:41,999 --> 00:35:44,919
+the automate.io to someone. Yes.
+
+557
+00:35:44,920 --> 00:35:49,562
+So, this is exactly the same way we replicate the
+
+558
+00:35:49,563 --> 00:35:52,918
+deautomate.io in multiple, eh, domains and multiple,
+
+559
+00:35:52,919 --> 00:35:56,739
+eh, uh, websites and sell to different businesses.
+
+560
+00:35:57,481 --> 00:36:00,031
+Is it right? Is it right? Yeah.
+
+561
+00:36:00,032 --> 00:36:02,251
+So, so, so the only difference, so,
+
+562
+00:36:02,481 --> 00:36:02,888
+and, and
+
+563
+00:36:02,889 --> 00:36:04,994
+<v Syed A Bilgrami>guys, look, this is, this is,
+
+564
+00:36:04,995 --> 00:36:07,366
+um, we, so,
+
+565
+00:36:07,367 --> 00:36:10,175
+Naughty, number one, Naughty is moving away from just selling things.
+
+566
+00:36:11,175 --> 00:36:14,463
+Okay. Okay. Because VoiceNow,
+
+567
+00:36:14,464 --> 00:36:16,783
+um, is like a commodity.
+
+568
+00:36:16,784 --> 00:36:19,010
+It's very good to start with,
+
+569
+00:36:19,353 --> 00:36:22,017
+but so many people are doing VoiceNow.
+
+570
+00:36:22,563 --> 00:36:24,647
+Hmm. Yes. So,
+
+571
+00:36:24,648 --> 00:36:27,217
+um, that's why, um,
+
+572
+00:36:27,227 --> 00:36:30,240
+Naughty is becoming more than just voice.
+
+573
+00:36:30,241 --> 00:36:33,295
+<v Chao liu>So, if you look at, It is basically more into,
+
+574
+00:36:33,296 --> 00:36:35,305
+like, infrastructure, basically, because,
+
+575
+00:36:35,306 --> 00:36:39,446
+AI infrastructure. Correct. Yes. Because if you look at where,
+
+576
+00:36:39,447 --> 00:36:44,190
+oh gosh, uhm,
+
+577
+00:36:44,201 --> 00:36:47,143
+if you look at where Naughty is moving to,
+
+578
+00:36:47,144 --> 00:36:47,995
+one second.
+
+579
+00:37:01,164 --> 00:37:05,601
+So, if you look at where Knotty is moving into,
+
+580
+00:37:05,895 --> 00:37:08,586
+is that we've got one-click voice deployment,
+
+581
+00:37:09,082 --> 00:37:12,144
+we have, uhm,
+
+582
+00:37:12,155 --> 00:37:15,739
+so if you look at the one-click experience, so we've got the AI receptionist,
+
+583
+00:37:16,406 --> 00:37:19,441
+we've got Jira. We've the AI personal assistant.
+
+584
+00:37:20,435 --> 00:37:22,545
+We've got the OpenCourse setup.
+
+585
+00:37:23,017 --> 00:37:26,438
+With OpenCourse, you can become a,
+
+586
+00:37:27,438 --> 00:37:29,548
+you can become a,
+
+587
+00:37:30,062 --> 00:37:33,609
+you can create the marketing. The social media marketing.
+
+588
+00:37:33,828 --> 00:37:36,039
+You can create the SEO.
+
+589
+00:37:36,983 --> 00:37:41,103
+With AI Voice, you can do sales,
+
+590
+00:37:41,344 --> 00:37:44,632
+sales. You can do lead generation.
+
+591
+00:37:45,011 --> 00:37:47,275
+With AI Chatbot,
+
+592
+00:37:47,303 --> 00:37:50,493
+you can do posting. You can support. And,
+
+593
+00:37:50,664 --> 00:37:53,436
+with, uhm, AI Personal Assistant,
+
+594
+00:37:54,436 --> 00:37:58,541
+this is the, uhm,
+
+595
+00:37:58,551 --> 00:38:01,808
+this is the Personal Assistant. So you can see,
+
+596
+00:38:02,173 --> 00:38:05,203
+that's it. This can be designed by OpenClaw.
+
+597
+00:38:06,203 --> 00:38:08,421
+Uh, Uh, no, no.
+
+598
+00:38:08,422 --> 00:38:10,990
+Open, OpenClaw will be doing the,
+
+599
+00:38:10,991 --> 00:38:13,115
+similar to like a paperclip.
+
+600
+00:38:13,326 --> 00:38:16,066
+Uh, that we discussed. Like, uhm,
+
+601
+00:38:16,077 --> 00:38:18,508
+so OpenClaw will do that SEO,
+
+602
+00:38:18,509 --> 00:38:21,624
+uhm, research, and all those kind of things.
+
+603
+00:38:22,163 --> 00:38:24,503
+And, these are Ewa,
+
+604
+00:38:24,787 --> 00:38:28,361
+Rosa, and there is another one which is with the chatbot.
+
+605
+00:38:28,362 --> 00:38:32,477
+They are all, uhm, naughty voice agents or chatbots,
+
+606
+00:38:32,478 --> 00:38:37,537
+basically. Correct? I mean, it's kind of an integration of several
+
+607
+00:38:37,898 --> 00:38:42,196
+services all into one. Am I correct in my understanding?
+
+608
+00:38:42,197 --> 00:38:46,834
+Yes, so, so we are Naughty is
+
+609
+00:38:46,835 --> 00:38:51,649
+now moving into supporting agencies to provide AI
+
+610
+00:38:51,650 --> 00:38:55,112
+infrastructure rather than just AI voice.
+
+611
+00:38:56,112 --> 00:38:59,551
+That's, that's. That's what I'm trying to say. But,
+
+612
+00:38:59,619 --> 00:39:03,674
+but then how we will, uhm.
+
+613
+00:39:03,684 --> 00:39:08,338
+Because this is ideally this is the kind of thing that we
+
+614
+00:39:08,339 --> 00:39:10,745
+want to provide for our,
+
+615
+00:39:11,058 --> 00:39:13,903
+our subgroups. Right? So say,
+
+616
+00:39:13,904 --> 00:39:17,656
+for example, or like at the sign up customer say,
+
+617
+00:39:17,657 --> 00:39:20,306
+OK, I just want, uhm,
+
+618
+00:39:20,317 --> 00:39:23,456
+personal assistant and the voice agent, right?
+
+619
+00:39:23,821 --> 00:39:27,792
+Then they, they take the check this thing and then,
+
+620
+00:39:27,793 --> 00:39:31,120
+uhm. They move on in the pay and basically that's it.
+
+621
+00:39:32,011 --> 00:39:34,769
+Right? I mean, this is this is the kind of thing that we want
+
+622
+00:39:34,770 --> 00:39:37,857
+for our sub sub account or sub agencies.
+
+623
+00:39:38,493 --> 00:39:40,853
+So how this thing will happen?
+
+624
+00:39:42,064 --> 00:39:46,600
+Am I correct in my understanding Ali? Yes.
+
+625
+00:39:47,600 --> 00:39:50,415
+Yes. Yes.
+
+626
+00:39:50,416 --> 00:39:52,977
+So, so, so, well,
+
+627
+00:39:52,978 --> 00:39:55,350
+so at the moment, for example, I,
+
+628
+00:39:55,351 --> 00:39:59,141
+I, I'm supporting, this is my.
+
+629
+00:39:59,142 --> 00:40:01,377
+Uhm, open clause.
+
+630
+00:40:01,800 --> 00:40:06,606
+So I'm doing this manually at the moment when people is asking
+
+631
+00:40:06,607 --> 00:40:09,015
+for, for example, uh,
+
+632
+00:40:09,026 --> 00:40:11,105
+SEO assistant, uhm,
+
+633
+00:40:11,116 --> 00:40:13,533
+or social media assistant, I'm doing this manually.
+
+634
+00:40:13,849 --> 00:40:18,282
+But again, when, where we are going is we want to automate this,
+
+635
+00:40:18,283 --> 00:40:21,533
+uh, but we're not there yet because no one is there yet.
+
+636
+00:40:21,794 --> 00:40:24,466
+But at the moment we can do it manually.
+
+637
+00:40:25,463 --> 00:40:30,231
+In the future, we can automate it. I'm with
+
+638
+00:40:44,597 --> 00:40:47,933
+Packages, set up seven and a half thousand pounds,
+
+639
+00:40:48,192 --> 00:40:50,461
+and then we profit share with the, uh,
+
+640
+00:40:50,472 --> 00:40:53,026
+with the reseller. So,
+
+641
+00:40:53,027 --> 00:40:56,001
+uh,
+
+642
+00:40:56,011 --> 00:40:58,752
+the, the question I have there is,
+
+643
+00:40:58,753 --> 00:41:02,122
+that, uh, you showed that my sub-account,
+
+644
+00:41:02,123 --> 00:41:06,719
+uh, reseller will be getting the sub-account where he can manage his
+
+645
+00:41:06,720 --> 00:41:10,591
+leads, right? So from,
+
+646
+00:41:10,592 --> 00:41:12,965
+uh, from here?
+
+647
+00:41:13,325 --> 00:41:15,613
+Yeah. Yes. Well, that's,
+
+648
+00:41:15,743 --> 00:41:20,443
+that's like, we got the CRM from Naughty and now
+
+649
+00:41:20,851 --> 00:41:26,165
+we got the CRM from Naughty. Now the automate.io can provide
+
+650
+00:41:26,166 --> 00:41:30,852
+the same sub-account as we get to our several different
+
+651
+00:41:30,853 --> 00:41:35,426
+resellers. Yes. Who can manage their leads on
+
+652
+00:41:35,427 --> 00:41:39,331
+these sub-accounts and do the marketing or resell,
+
+653
+00:41:40,127 --> 00:41:43,127
+sell the services what we are providing.
+
+654
+00:41:43,432 --> 00:41:46,932
+And we are, we are basically getting from them.
+
+655
+00:41:46,933 --> 00:41:51,664
+The naughty. So we will be splitting the profit
+
+656
+00:41:51,818 --> 00:41:55,377
+from the sales,
+
+657
+00:41:55,378 --> 00:41:57,467
+right? Yeah. Uh,
+
+658
+00:41:57,477 --> 00:42:01,719
+well, the business model is what your business model is.
+
+659
+00:42:01,756 --> 00:42:04,627
+I'm just saying, this is. What my agency is doing.
+
+660
+00:42:04,628 --> 00:42:07,679
+Yes. Okay.
+
+661
+00:42:08,679 --> 00:42:10,851
+But, um,
+
+662
+00:42:10,862 --> 00:42:14,093
+yeah, I'll say, did you, did you go to the point?
+
+663
+00:42:14,094 --> 00:42:17,142
+Um,
+
+664
+00:42:17,153 --> 00:42:20,075
+I mean, basically. The, what, uh,
+
+665
+00:42:20,085 --> 00:42:22,913
+originally what we were thinking,
+
+666
+00:42:23,218 --> 00:42:25,417
+and correct me if I'm wrong, uh,
+
+667
+00:42:25,428 --> 00:42:30,583
+Ali, that we say we
+
+668
+00:42:30,584 --> 00:42:35,882
+are, um, we are the Automate.io. We are and Chow
+
+669
+00:42:35,883 --> 00:42:39,507
+is, uhm, is, is an agency,
+
+670
+00:42:39,752 --> 00:42:43,553
+right? And now Chow,
+
+671
+00:42:43,554 --> 00:42:45,616
+he wants to, he,
+
+672
+00:42:45,935 --> 00:42:49,315
+we don't want him to know about our,
+
+673
+00:42:49,709 --> 00:42:51,940
+that from, um. where we are getting our service,
+
+674
+00:42:52,127 --> 00:42:56,720
+right? So, but Chow sells his local neighborhood,
+
+675
+00:42:56,721 --> 00:42:59,338
+the whole, uhm, everybody, that,
+
+676
+00:42:59,339 --> 00:43:03,512
+OK, I'm, I'm the person who you can contact,
+
+677
+00:43:03,513 --> 00:43:06,354
+uh, to, for the.
+
+678
+00:43:06,355 --> 00:43:09,276
+for the voice agency. He signs them up.
+
+679
+00:43:09,277 --> 00:43:13,366
+He, Chow charges them $150,
+
+680
+00:43:13,367 --> 00:43:18,548
+but we are, but we are charging Chow $100,
+
+681
+00:43:18,549 --> 00:43:21,095
+and $50 is what Chow is keeping.
+
+682
+00:43:21,096 --> 00:43:23,933
+Thank you. Correct. So,
+
+683
+00:43:23,934 --> 00:43:27,136
+uh, so Chow, how this thing will,
+
+684
+00:43:27,971 --> 00:43:30,247
+will be incorporated in this,
+
+685
+00:43:30,248 --> 00:43:32,023
+uh, CRM and all
+
+686
+00:43:32,024 --> 00:43:34,860
+<v Syyad Ali Raza Kazmi>those things? Like, for now,
+
+687
+00:43:34,861 --> 00:43:37,514
+sorry, I'm just adding, uh, some words.
+
+688
+00:43:37,826 --> 00:43:42,378
+Like, for now, how we, our website is designed for the end customer,
+
+689
+00:43:42,824 --> 00:43:45,245
+not for the resellers. So,
+
+690
+00:43:45,246 --> 00:43:49,254
+how we can adjust the resellers within this system?
+
+691
+00:43:50,254 --> 00:43:54,273
+<v Chao liu>So, look, look, guys, I, I, I think there's too much Two things.
+
+692
+00:43:54,807 --> 00:43:57,985
+I, I think you need to pick up a few more customers before you
+
+693
+00:43:57,986 --> 00:44:00,753
+can resell really well. I,
+
+694
+00:44:00,754 --> 00:44:05,457
+I, I wouldn't recommend you to advertise reselling straight
+
+695
+00:44:05,458 --> 00:44:09,675
+away. I think you need to close a few more Thank you.
+
+696
+00:44:09,676 --> 00:44:12,181
+Voice customers first,
+
+697
+00:44:12,362 --> 00:44:14,963
+but of course,
+
+698
+00:44:15,250 --> 00:44:19,068
+if you have people asking for your,
+
+699
+00:44:19,718 --> 00:44:21,990
+to resell your services, that's different.
+
+700
+00:44:22,128 --> 00:44:24,890
+Then I think you can propose this.
+
+701
+00:44:24,891 --> 00:44:29,725
+Like, the reason we were thinking
+
+702
+00:44:29,726 --> 00:44:34,239
+about this is that for now we are running ads
+
+703
+00:44:34,901 --> 00:44:39,447
+and we got the package from you and you are
+
+704
+00:44:39,448 --> 00:44:43,379
+supporting this very well. But in the future,
+
+705
+00:44:43,650 --> 00:44:48,423
+we need to spend that much money in advertisement and
+
+706
+00:44:49,067 --> 00:44:51,581
+that will be, uh,
+
+707
+00:44:51,592 --> 00:44:53,754
+more cost for the business.
+
+708
+00:44:54,111 --> 00:44:57,110
+So, we were thinking to,
+
+709
+00:44:57,111 --> 00:45:01,649
+provide some kind of offer so people can
+
+710
+00:45:02,688 --> 00:45:07,733
+find the customers on their own and they
+
+711
+00:45:07,734 --> 00:45:11,326
+can lead, uh, to us and we will be sharing the,
+
+712
+00:45:11,327 --> 00:45:14,200
+uh, profits. with them.
+
+713
+00:45:14,540 --> 00:45:19,335
+And basically, some kind of affiliate where
+
+714
+00:45:19,336 --> 00:45:24,354
+the people can easily earn the money by selling the services
+
+715
+00:45:24,736 --> 00:45:29,265
+and they don't need to set up the back end.
+
+716
+00:45:29,266 --> 00:45:31,959
+So, uhm, if you're looking for affiliates,
+
+717
+00:45:32,007 --> 00:45:35,040
+okay, then you don't need,
+
+718
+00:45:36,040 --> 00:45:38,284
+you don't need this, okay?
+
+719
+00:45:38,897 --> 00:45:42,026
+You just need, which you already have,
+
+720
+00:45:42,479 --> 00:45:44,571
+is this ability.
+
+721
+00:45:44,572 --> 00:45:47,128
+Okay. So,
+
+722
+00:45:47,213 --> 00:45:50,194
+so, you, if you're looking for,
+
+723
+00:45:50,195 --> 00:45:52,556
+this is affiliates, okay,
+
+724
+00:45:52,673 --> 00:45:56,272
+where you can grow with lots and lots of customers.
+
+725
+00:45:57,272 --> 00:46:00,036
+Okay, this is what you're proposing,
+
+726
+00:46:01,003 --> 00:46:04,157
+okay. Uhm,
+
+727
+00:46:04,167 --> 00:46:07,075
+can you make it more easy?
+
+728
+00:46:08,075 --> 00:46:10,673
+Sorry? Uh,
+
+729
+00:46:10,684 --> 00:46:15,027
+like, we, uh, we got, we got the CRM from Naughty,
+
+730
+00:46:15,299 --> 00:46:19,581
+which shows that we have a subaccount of Snotty,
+
+731
+00:46:19,745 --> 00:46:24,016
+whatever your company is registered on the GoHigh level.
+
+732
+00:46:24,842 --> 00:46:27,034
+So, if, let's,
+
+733
+00:46:27,870 --> 00:46:30,123
+if I, I show you my screen,
+
+734
+00:46:30,646 --> 00:46:33,567
+let me share the screen.
+
+735
+00:46:34,567 --> 00:46:39,701
+Okay. Can you see my screen?
+
+736
+00:46:39,702 --> 00:46:44,174
+Yeah. Okay. So as you showed that,
+
+737
+00:46:44,175 --> 00:46:48,631
+uh, uhm,
+
+738
+00:46:48,642 --> 00:46:53,109
+in the drawing, uh, that we are getting the subaccount from,
+
+739
+00:46:53,110 --> 00:46:58,558
+uh, uh, Naughty and we can provide
+
+740
+00:46:58,559 --> 00:47:01,757
+the subaccounts to other people, uh,
+
+741
+00:47:01,768 --> 00:47:03,930
+like affiliate, uh, users. But,
+
+742
+00:47:03,931 --> 00:47:06,230
+but, hi,
+
+743
+00:47:06,231 --> 00:47:08,347
+uh, uh,
+
+744
+00:47:08,348 --> 00:47:11,517
+uh, uh, Ali, my question is, if they are just an affiliate,
+
+745
+00:47:12,064 --> 00:47:14,530
+why do they need to have subaccounts?
+
+746
+00:47:14,531 --> 00:47:18,872
+Because, with affiliates, they're not handling the customers,
+
+747
+00:47:19,292 --> 00:47:22,167
+they're not building the AI voice,
+
+748
+00:47:22,319 --> 00:47:24,338
+you are. Yeah, actually,
+
+749
+00:47:24,339 --> 00:47:26,698
+uh. Resellers,
+
+750
+00:47:26,699 --> 00:47:29,846
+that's different. For resellers, it's their customer, so they are handling everything,
+
+751
+00:47:29,862 --> 00:47:34,098
+not you. I think that there is a,
+
+752
+00:47:34,099 --> 00:47:36,133
+there is some, uhm,
+
+753
+00:47:36,134 --> 00:47:38,388
+some misunderstanding.
+
+754
+00:47:38,389 --> 00:47:41,042
+Basically, what he meant,
+
+755
+00:47:41,416 --> 00:47:44,197
+what we are trying to achieve over here is that,
+
+756
+00:47:44,795 --> 00:47:49,136
+rather than we, uhm, ask, rather than we do the marketing,
+
+757
+00:47:49,137 --> 00:47:51,396
+we ask people to do the,
+
+758
+00:47:51,397 --> 00:47:53,646
+to do the marketing on, on our behalf,
+
+759
+00:47:53,974 --> 00:47:58,444
+right, for themselves, right? They will be marketing their,
+
+760
+00:47:58,505 --> 00:48:00,800
+our service under their name,
+
+761
+00:48:02,322 --> 00:48:08,506
+right? Similar to what you are doing with that artificialignorance.io,
+
+762
+00:48:08,507 --> 00:48:12,435
+right? It is, nobody knows that behind the scene,
+
+763
+00:48:12,436 --> 00:48:14,471
+it's Nauti's platform,
+
+764
+00:48:14,600 --> 00:48:18,779
+right? For, for the client, it is just this thing.
+
+765
+00:48:19,484 --> 00:48:21,488
+They are selling it, right?
+
+766
+00:48:21,723 --> 00:48:23,973
+But, they can also sell,
+
+767
+00:48:23,974 --> 00:48:26,534
+uhm, but, say, for example,
+
+768
+00:48:26,913 --> 00:48:29,125
+they sell it to Artificial Ignorance,
+
+769
+00:48:29,963 --> 00:48:34,222
+but Artificial Ignorance also created another sub-account,
+
+770
+00:48:35,071 --> 00:48:40,991
+and then that sub-account uses the services from ArtificialIgnorance.io.
+
+771
+00:48:41,167 --> 00:48:43,502
+So, you know,
+
+772
+00:48:43,503 --> 00:48:45,875
+so, so, so, so, so, this is,
+
+773
+00:48:45,876 --> 00:48:48,818
+this is where, uhm, uhm,
+
+774
+00:48:48,828 --> 00:48:51,787
+the disconnect is. Okay,
+
+775
+00:48:51,788 --> 00:48:55,518
+so, so you're not looking for affiliates, you're actually looking for resellers.
+
+776
+00:48:55,958 --> 00:48:59,588
+Yeah. Okay. Okay,
+
+777
+00:48:59,589 --> 00:49:04,084
+yeah, so, so, then it's back to our initial discussion.
+
+778
+00:49:04,085 --> 00:49:06,235
+So, at the moment,
+
+779
+00:49:06,476 --> 00:49:09,680
+we have not built everything to automation.
+
+780
+00:49:10,680 --> 00:49:13,997
+We want to get there. But we're not there yet.
+
+781
+00:49:14,330 --> 00:49:17,468
+It's the simple answer. Okay.
+
+782
+00:49:18,398 --> 00:49:20,987
+So, so, say, for example,
+
+783
+00:49:20,988 --> 00:49:24,695
+if we want to achieve what we are thinking,
+
+784
+00:49:24,805 --> 00:49:29,047
+right, uh, what will be the best way of achieving that thing?
+
+785
+00:49:29,048 --> 00:49:34,047
+Uhm.
+
+786
+00:49:34,165 --> 00:49:37,044
+So, well. Yeah,
+
+787
+00:49:37,045 --> 00:49:39,486
+yeah. Sorry, go on Ali.
+
+788
+00:49:39,487 --> 00:49:41,789
+Uh,
+
+789
+00:49:42,033 --> 00:49:44,114
+Just to, just to clear one thing.
+
+790
+00:49:44,453 --> 00:49:49,123
+But for now, right now, we can provide the same subaccount
+
+791
+00:49:49,124 --> 00:49:51,724
+to our clients as well. Yes, correct.
+
+792
+00:49:52,724 --> 00:49:55,031
+But, let's say, if,
+
+793
+00:49:55,374 --> 00:49:57,527
+if I have a end customer,
+
+794
+00:49:57,528 --> 00:50:00,716
+this, this George Reeves is a end customer.
+
+795
+00:50:00,717 --> 00:50:04,752
+Yeah. Uh, he is a business owner and we provide,
+
+796
+00:50:04,753 --> 00:50:06,948
+we upsell this, uh,
+
+797
+00:50:06,959 --> 00:50:10,520
+subaccount, him, to, uh, to manage his leads and,
+
+798
+00:50:10,521 --> 00:50:14,611
+uh, other customers as well. But if I say,
+
+799
+00:50:14,800 --> 00:50:18,962
+Joni is a reseller and he needs,
+
+800
+00:50:19,129 --> 00:50:22,193
+this is the same CRM as well,
+
+801
+00:50:22,211 --> 00:50:24,884
+because he can manage.
+
+802
+00:50:24,885 --> 00:50:29,382
+And the people like, uh,
+
+803
+00:50:29,404 --> 00:50:31,526
+Gregory Reeves and other, yeah.
+
+804
+00:50:32,910 --> 00:50:35,950
+We can provide that at the moment.
+
+805
+00:50:36,225 --> 00:50:37,962
+Yes. So,
+
+806
+00:50:37,963 --> 00:50:42,962
+<v Syed A Bilgrami>uh,
+
+807
+00:50:47,462 --> 00:50:50,853
+I mean, it is, it is, what's missing?
+
+808
+00:50:52,240 --> 00:50:55,086
+Yeah, I mean, basically, uhm,
+
+809
+00:50:55,097 --> 00:50:58,402
+for our sub-accounts, if we ask them to,
+
+810
+00:50:58,403 --> 00:51:01,195
+uhm,
+
+811
+00:51:01,205 --> 00:51:04,895
+creating their own sub-account, we need to have some,
+
+812
+00:51:05,063 --> 00:51:07,111
+something in between, which can,
+
+813
+00:51:07,112 --> 00:51:12,495
+uhm, because for the sub-accounts. uhm,
+
+814
+00:51:12,506 --> 00:51:15,737
+they will still be creating things on,
+
+815
+00:51:15,738 --> 00:51:18,931
+uhm, on CRM dot,
+
+816
+00:51:19,516 --> 00:51:22,647
+or basically there is still a manual work that we need to do.
+
+817
+00:51:23,647 --> 00:51:27,832
+This is, this is what, this is what my, my understanding is that we
+
+818
+00:51:27,833 --> 00:51:31,155
+still need to do some manual work over here.
+
+819
+00:51:32,815 --> 00:51:35,815
+At which point we need to do that manual work?
+
+820
+00:51:36,814 --> 00:51:39,732
+Like, uhm, so, so, so they can provide,
+
+821
+00:51:39,733 --> 00:51:44,023
+Unlimited, uhm,
+
+822
+00:51:44,055 --> 00:51:46,501
+CRM to their clients,
+
+823
+00:51:46,502 --> 00:51:50,014
+right? But having,
+
+824
+00:51:50,015 --> 00:51:52,263
+uh, but connecting,
+
+825
+00:51:52,264 --> 00:51:54,459
+uhm,
+
+826
+00:51:54,491 --> 00:51:58,880
+their phone calls. To the Naughty Plate,
+
+827
+00:51:58,881 --> 00:52:01,002
+uh, to, uhm,
+
+828
+00:51:59,253 --> 00:52:01,671
+uhm, NA10.
+
+829
+00:52:01,672 --> 00:52:03,883
+Am I correct? Yes.
+
+830
+00:52:03,942 --> 00:52:06,640
+Yes, you are. Yeah,
+
+831
+00:52:06,641 --> 00:52:08,047
+you're correct.
+
+832
+00:52:09,047 --> 00:52:11,217
+<v Syyad Ali Raza Kazmi>Okay, uh,
+
+833
+00:52:11,238 --> 00:52:13,281
+Sayyid, what was your last question?
+
+834
+00:52:13,282 --> 00:52:16,678
+Sorry, we moved to other,
+
+835
+00:52:16,679 --> 00:52:20,021
+<v Syed A Bilgrami>uh, then I have,
+
+836
+00:52:20,022 --> 00:52:22,115
+I have no, no other question. Um, but,
+
+837
+00:52:22,116 --> 00:52:25,036
+uh, I mean, this is what my understanding is,
+
+838
+00:52:25,037 --> 00:52:27,467
+um, is that,
+
+839
+00:52:27,468 --> 00:52:31,251
+uh, this is what, um,
+
+840
+00:52:31,262 --> 00:52:33,543
+what will, but how,
+
+841
+00:52:33,544 --> 00:52:36,282
+how we are going to do. Yeah.
+
+842
+00:52:37,282 --> 00:52:41,946
+I mean, we can basically,
+
+843
+00:52:41,947 --> 00:52:46,967
+uh, this CRM right now is kind of a value addition
+
+844
+00:52:46,968 --> 00:52:52,086
+for our customers. Yes,
+
+845
+00:52:52,087 --> 00:52:54,111
+it is. So, so, I, I, look, so,
+
+846
+00:52:54,688 --> 00:52:58,068
+so the way I look at it is that, uhm,
+
+847
+00:52:58,079 --> 00:53:01,087
+if you're looking at end users, uhm,
+
+848
+00:53:01,097 --> 00:53:04,521
+it makes you more competitive because you can offer them more services.
+
+849
+00:53:04,522 --> 00:53:07,676
+Which most of your competitors cannot,
+
+850
+00:53:07,913 --> 00:53:11,323
+that's number one. If you're looking at the reseller model,
+
+851
+00:53:11,506 --> 00:53:16,122
+it means that the resellers can have their own white label version of the
+
+852
+00:53:16,123 --> 00:53:19,416
+CRM system. So, make, it makes your,
+
+853
+00:53:19,514 --> 00:53:23,348
+you, a very, a effective reseller partner.
+
+854
+00:53:24,348 --> 00:53:26,761
+But only for the CRM part,
+
+855
+00:53:27,067 --> 00:53:30,241
+but for the phone call, uh,
+
+856
+00:53:30,252 --> 00:53:33,237
+we still, it will still be handed by,
+
+857
+00:53:33,238 --> 00:53:35,343
+uhm, by Naughty.
+
+858
+00:53:35,344 --> 00:53:37,609
+Or like, by us basically.
+
+859
+00:53:37,610 --> 00:53:39,721
+Uh,
+
+860
+00:53:39,731 --> 00:53:41,757
+well, so, so because Naughty,
+
+861
+00:53:41,758 --> 00:53:44,171
+um, we've created Naughty.
+
+862
+00:53:44,206 --> 00:53:47,014
+So we can look at how to,
+
+863
+00:53:47,015 --> 00:53:50,991
+uh, uhm, uhm,
+
+864
+00:53:51,002 --> 00:53:55,310
+we can create a white label for your customer,
+
+865
+00:53:55,311 --> 00:53:57,688
+uhm, for, for,
+
+866
+00:53:57,689 --> 00:53:59,767
+uhm, in terms of dashboard,
+
+867
+00:53:59,768 --> 00:54:02,412
+uhm, of course there'll be a little bit extra cost,
+
+868
+00:54:02,413 --> 00:54:05,024
+uhm, on, uh,
+
+869
+00:54:05,035 --> 00:54:09,614
+on that front, uh, because you are creating a new reseller and not you
+
+870
+00:54:09,615 --> 00:54:11,730
+need to, uhm,
+
+871
+00:54:11,741 --> 00:54:15,010
+buy more servers and Cloudflare space,
+
+872
+00:54:15,284 --> 00:54:20,349
+but it gives you the ability to give the customer
+
+873
+00:54:20,350 --> 00:54:24,544
+a phone num, a phone platform for them to use,
+
+874
+00:54:25,544 --> 00:54:28,604
+which, which no one else provides.
+
+875
+00:54:38,927 --> 00:54:42,818
+Um,
+
+876
+00:54:42,829 --> 00:54:44,865
+okay, it's, uh,
+
+877
+00:54:44,876 --> 00:54:47,147
+kind of, kind of bit confusing,
+
+878
+00:54:47,148 --> 00:54:49,225
+uhm, that, uhm,
+
+879
+00:54:49,236 --> 00:54:52,647
+can you explain? Okay, so, uh,
+
+880
+00:54:52,658 --> 00:54:55,057
+if I explain.
+
+881
+00:54:55,058 --> 00:54:59,876
+One second, uhm,
+
+882
+00:54:59,887 --> 00:55:03,255
+let me share a screen. Okay,
+
+883
+00:55:03,256 --> 00:55:06,326
+so, uhm, at the moment, so you've got,
+
+884
+00:55:06,327 --> 00:55:08,330
+uhm,
+
+885
+00:55:08,352 --> 00:55:10,653
+so this is, uh, let me,
+
+886
+00:55:11,297 --> 00:55:13,481
+so this is, this is Knotty,
+
+887
+00:55:13,482 --> 00:55:17,746
+uhm,
+
+888
+00:55:17,767 --> 00:55:20,593
+this is the,
+
+889
+00:55:21,593 --> 00:55:25,693
+Alt, TheUltimate.io,
+
+890
+00:55:25,694 --> 00:55:30,693
+uhm,
+
+891
+00:55:31,408 --> 00:55:33,605
+this is, uhm,
+
+892
+00:55:33,626 --> 00:55:37,673
+Client, Peace.
+
+893
+00:55:37,674 --> 00:55:39,982
+Okay, so at the moment, uhm,
+
+894
+00:55:39,992 --> 00:55:43,149
+you have the Client, so the Client, uhm,
+
+895
+00:55:43,159 --> 00:55:46,784
+buys the voice service through TheUltimate.io,
+
+896
+00:55:47,784 --> 00:55:52,806
+and Notty provides a,
+
+897
+00:55:52,859 --> 00:55:57,859
+WhiteLabelVoicePlatform,
+
+898
+00:55:58,145 --> 00:56:03,182
+and so the Customer will visit
+
+899
+00:56:04,608 --> 00:56:05,772
+the WhiteLabelPlatform,
+
+900
+00:56:15,422 --> 00:56:19,231
+and here, uh, we have, uhm, and, uh, the WhiteLabelPlatform will give the Client
+
+901
+00:56:19,259 --> 00:56:22,014
+access to all the voice information,
+
+902
+00:56:22,234 --> 00:56:23,617
+right? This is what's happening at
+
+903
+00:56:23,618 --> 00:56:28,666
+<v Chao liu>the moment. Okay, uhm,
+
+904
+00:56:28,687 --> 00:56:32,686
+so, if you have a reseller now,
+
+905
+00:56:45,215 --> 00:56:47,237
+so, uhm,
+
+906
+00:56:47,238 --> 00:56:50,264
+so, so, so basically move from the client,
+
+907
+00:56:50,265 --> 00:56:57,190
+right? I mean, from the client, there is, uhm,
+
+908
+00:56:57,191 --> 00:56:59,465
+yeah, so,
+
+909
+00:56:59,734 --> 00:57:04,354
+oh, hang Gosh, I don't know
+
+910
+00:57:04,355 --> 00:57:06,412
+why. Uhm,
+
+911
+00:57:06,413 --> 00:57:09,650
+yeah, so, okay,
+
+912
+00:57:09,651 --> 00:57:11,963
+so, there. Oh, gosh,
+
+913
+00:57:11,964 --> 00:57:16,065
+why is it? Okay,
+
+914
+00:57:16,066 --> 00:57:19,591
+right, so, if we have a reseller now,
+
+915
+00:57:19,592 --> 00:57:29,355
+the, the, uhm,
+
+916
+00:57:29,356 --> 00:57:31,465
+so,
+
+917
+00:57:31,466 --> 00:57:33,540
+the ultimate has created a reseller.
+
+918
+00:57:33,541 --> 00:57:38,131
+Uhm, we would then need to create a different white
+
+919
+00:57:38,132 --> 00:57:42,908
+label voice platform, so that the client can
+
+920
+00:57:42,909 --> 00:57:45,430
+visit the, the platform.
+
+921
+00:57:45,431 --> 00:57:48,042
+So, if the reseller is called,
+
+922
+00:57:48,043 --> 00:57:50,153
+uhm,
+
+923
+00:57:50,164 --> 00:57:53,918
+let's say for example, uhm, uh,
+
+924
+00:57:53,928 --> 00:57:55,938
+crm.uh, or, or,
+
+925
+00:57:55,939 --> 00:57:59,708
+or, dash, dashboard.abc.com.
+
+926
+00:58:00,262 --> 00:58:04,958
+So, uhm, what, what Notty will need to create is
+
+927
+00:58:05,248 --> 00:58:10,343
+a, a, a dashboard.abc white label platform which
+
+928
+00:58:10,452 --> 00:58:13,936
+the reseller's client will visit to look at all the voice.
+
+929
+00:58:14,493 --> 00:58:18,817
+That's what we need to create. Yes,
+
+930
+00:58:18,818 --> 00:58:21,927
+exactly. Uh,
+
+931
+00:58:21,949 --> 00:58:24,238
+this is what I am talking about that,
+
+932
+00:58:24,543 --> 00:58:27,021
+no, we got the services from the,
+
+933
+00:58:27,454 --> 00:58:32,004
+the Automate. Uh, Notty from the Notty and the Automate have
+
+934
+00:58:32,005 --> 00:58:36,189
+two programs. A reseller program and direct approach to the client.
+
+935
+00:58:36,723 --> 00:58:40,049
+Then if the Automate got a reseller,
+
+936
+00:58:40,412 --> 00:58:43,173
+then it, the,
+
+937
+00:58:43,750 --> 00:58:48,260
+then the white label platform will be created by the Notty and which
+
+938
+00:58:48,261 --> 00:58:51,544
+is a, a,
+
+939
+00:58:51,545 --> 00:58:53,586
+a, you are currently offering, offer,
+
+940
+00:58:54,067 --> 00:58:56,401
+right? So, so what we,
+
+941
+00:58:56,551 --> 00:58:59,259
+so, ok, so, so this part,
+
+942
+00:58:59,260 --> 00:59:01,482
+uhm, as far as I know,
+
+943
+00:59:01,483 --> 00:59:04,580
+we, we, we, uhm,
+
+944
+00:59:04,590 --> 00:59:08,483
+after I asked Avi about whether we can create a white label for this,
+
+945
+00:59:08,484 --> 00:59:10,750
+because this is very, very, very heavy.
+
+946
+00:59:11,312 --> 00:59:14,539
+What we can definitely create is,
+
+947
+00:59:14,540 --> 00:59:17,894
+uhm, dashboard like this,
+
+948
+00:59:18,712 --> 00:59:21,076
+but for your reseller.
+
+949
+00:59:21,077 --> 00:59:23,518
+So it could be abc.com. That,
+
+950
+00:59:23,519 --> 00:59:26,503
+we can create. Yes,
+
+951
+00:59:26,504 --> 00:59:30,816
+well, it's, it's, there is no problem that it,
+
+952
+00:59:30,913 --> 00:59:34,292
+it becomes a dashboard.abc or otherwise.
+
+953
+00:59:34,805 --> 00:59:37,156
+But the main thing is,
+
+954
+00:59:37,081 --> 00:59:41,895
+is that we only want to get
+
+955
+00:59:42,183 --> 00:59:46,438
+the backend from Naughty and don't want to tell the reseller and the client
+
+956
+00:59:46,715 --> 00:59:49,818
+that we are backed by the Naughty.
+
+957
+00:59:50,053 --> 00:59:53,241
+Yes. That's the reason why we can charge up.
+
+958
+00:59:53,242 --> 00:59:56,615
+And for now, our system is designed that,
+
+959
+00:59:56,616 --> 00:59:58,641
+uh,
+
+960
+00:59:58,651 --> 01:00:03,278
+we can directly provide these services to the client where
+
+961
+01:00:03,705 --> 01:00:08,299
+it's completely white labelled. But if we say we want a white
+
+962
+01:00:08,300 --> 01:00:10,634
+label for the, uh,
+
+963
+01:00:10,645 --> 01:00:15,922
+reseller, and if you provide that same,
+
+964
+01:00:15,923 --> 01:00:19,808
+uh, Naughty AI Pro account to the reseller,
+
+965
+01:00:20,233 --> 01:00:22,393
+then he, he,
+
+966
+01:00:22,394 --> 01:00:26,077
+he will be knowing that the back-end is from Naughty.
+
+967
+01:00:26,951 --> 01:00:29,494
+Yeah, so, so, uhm,
+
+968
+01:00:29,505 --> 01:00:32,346
+that, that, what you're asking for,
+
+969
+01:00:32,454 --> 01:00:35,306
+ask Avi, uhm,
+
+970
+01:00:35,316 --> 01:00:39,345
+whether that or how quickly,
+
+971
+01:00:39,678 --> 01:00:42,661
+how, how easy it is to create a,
+
+972
+01:00:43,399 --> 01:00:46,019
+a, a white label version of Naughty,
+
+973
+01:00:46,256 --> 01:00:48,428
+because my, my,
+
+974
+01:00:48,473 --> 01:00:51,691
+my experience is that that's quite difficult.
+
+975
+01:00:51,692 --> 01:00:54,672
+Uhm. And it's very,
+
+976
+01:00:54,673 --> 01:00:58,911
+very heavy, because I think Naughty itself is four million lines of code,
+
+977
+01:00:59,647 --> 01:01:04,180
+so, so they are quite difficult to do.
+
+978
+01:01:05,386 --> 01:01:07,604
+I, I think, uh, we don't need,
+
+979
+01:01:07,605 --> 01:01:10,675
+uh, to white label. Uh,
+
+980
+01:01:10,686 --> 01:01:12,834
+create a complete white label for Naughty,
+
+981
+01:01:12,835 --> 01:01:16,709
+but we need something between to just display,
+
+982
+01:01:16,710 --> 01:01:19,353
+uh.
+
+983
+01:01:19,363 --> 01:01:24,142
+Yeah, so, uh, uh, look, that, that side I think is better to ask
+
+984
+01:01:24,318 --> 01:01:26,426
+Avi. Okay. On, on,
+
+985
+01:01:26,427 --> 01:01:30,559
+on the Naughty side. Mm hmm.
+
+986
+01:01:30,570 --> 01:01:33,076
+Okay. Okay. Uh,
+
+987
+01:01:33,087 --> 01:01:36,726
+and, um, and Ali, you have another question as well?
+
+988
+01:01:37,522 --> 01:01:40,512
+Yeah. So.
+
+989
+01:01:40,513 --> 01:01:44,318
+Basically, on the client,
+
+990
+01:01:44,319 --> 01:01:46,653
+uh, lead nurturing and,
+
+991
+01:01:46,654 --> 01:01:50,748
+uh, lead getting, uh,
+
+992
+01:01:50,758 --> 01:01:52,987
+is this the last month of our, uh,
+
+993
+01:01:52,998 --> 01:01:55,397
+advertisement campaign or? Yes,
+
+994
+01:01:55,398 --> 01:01:59,106
+I think I think it stops on the 11th of May.
+
+995
+01:02:00,397 --> 01:02:02,848
+It will be stopped on the 11th of May?
+
+996
+01:02:03,627 --> 01:02:07,273
+Yes. So I think there will be,
+
+997
+01:02:07,274 --> 01:02:10,865
+uh,
+
+998
+01:02:10,866 --> 01:02:12,955
+28 days. 28 days or 26 days,
+
+999
+01:02:12,956 --> 01:02:16,256
+right? Yes. So first of all,
+
+1000
+01:02:16,257 --> 01:02:18,378
+how much we are, uh,
+
+1001
+01:02:18,389 --> 01:02:20,916
+spending per lead? Like, uh,
+
+1002
+01:02:20,927 --> 01:02:22,942
+if after, uh,
+
+1003
+01:02:22,953 --> 01:02:27,005
+the May, we want to run the campaign,
+
+1004
+01:02:27,006 --> 01:02:29,702
+on our own or from you,
+
+1005
+01:02:29,703 --> 01:02:32,246
+how much budget, realistically,
+
+1006
+01:02:32,247 --> 01:02:35,723
+we would need to run the campaigns?
+
+1007
+01:02:36,147 --> 01:02:40,756
+Well, so, so at the moment, so, do you remember I recorded a Loom
+
+1008
+01:02:40,882 --> 01:02:43,085
+for you last week? Yeah, yeah.
+
+1009
+01:02:43,086 --> 01:02:48,362
+As of last week, I think you spent 1,600.
+
+1010
+01:02:48,363 --> 01:02:52,894
+So, we will continue to spend until we finish the 3,000.
+
+1011
+01:02:54,195 --> 01:02:56,214
+So, right now, as 1,600...
+
+1012
+01:02:56,968 --> 01:02:59,165
+Of last week, yes.
+
+1013
+01:02:59,166 --> 01:03:03,933
+Of last week or last entire session?
+
+1014
+01:03:04,856 --> 01:03:09,126
+Last week, because I did a loom for you last week.
+
+1015
+01:03:09,644 --> 01:03:11,702
+Uh-huh. So,
+
+1016
+01:03:11,703 --> 01:03:15,879
+this is the, you know, till the that date,
+
+1017
+01:03:15,880 --> 01:03:19,521
+basically. This is the amount of money that was spent so far.
+
+1018
+01:03:19,522 --> 01:03:21,734
+Okay.
+
+1019
+01:03:22,734 --> 01:03:25,347
+That was the amount till that day last week,
+
+1020
+01:03:25,348 --> 01:03:28,631
+uh, from the start. Correct. Okay.
+
+1021
+01:03:28,632 --> 01:03:32,597
+Uh, uhm. I was going to multiply that from the weeks.
+
+1022
+01:03:33,154 --> 01:03:35,774
+Okay. So,
+
+1023
+01:03:35,777 --> 01:03:38,431
+so, so we will get this,
+
+1024
+01:03:38,432 --> 01:03:43,330
+uh, campaign, uh, till our $3000 is spent,
+
+1025
+01:03:43,331 --> 01:03:47,238
+basically. Correct. And if,
+
+1026
+01:03:47,239 --> 01:03:52,362
+if, if these $3000 are not completed
+
+1027
+01:03:52,363 --> 01:03:55,672
+in the month of May, then?
+
+1028
+01:03:56,672 --> 01:03:59,219
+No, no. So, so in, in all likelihood,
+
+1029
+01:03:59,220 --> 01:04:01,821
+unless we increase. the budget per day,
+
+1030
+01:04:01,822 --> 01:04:06,953
+uhm, it, it's more likely it's going to be finished maybe
+
+1031
+01:04:07,128 --> 01:04:11,930
+end of June, I think. Uh
+
+1032
+01:04:11,940 --> 01:04:15,550
+huh. That's what I mean. Basically, we want to just confirm that this,
+
+1033
+01:04:15,551 --> 01:04:20,188
+this, this this campaign will run till $3,000
+
+1034
+01:04:20,189 --> 01:04:22,604
+is finished, basically. Correct. Yes.
+
+1035
+01:04:23,381 --> 01:04:29,290
+But what will happen afterwards?
+
+1036
+01:04:31,048 --> 01:04:35,827
+So that, that, that will be a decision for you guys to make.
+
+1037
+01:04:37,168 --> 01:04:40,316
+What you would like to do going forwards?
+
+1038
+01:04:42,063 --> 01:04:44,315
+Yeah, I mean, basically we want to,
+
+1039
+01:04:44,366 --> 01:04:47,502
+I mean, of course, I mean, with the way that things are going,
+
+1040
+01:04:47,503 --> 01:04:50,686
+hopefully, uhm, we will,
+
+1041
+01:04:50,687 --> 01:04:52,141
+we are going to continue, but of course, we need to run the campaigns
+
+1042
+01:04:52,142 --> 01:04:55,804
+and everything by ourselves,
+
+1043
+01:04:55,805 --> 01:04:58,486
+right? So, so,
+
+1044
+01:04:58,487 --> 01:05:02,548
+okay, so, so there's two things. If you are a,
+
+1045
+01:05:02,549 --> 01:05:07,536
+um, a Naughty Ultimate Agency member,
+
+1046
+01:05:07,787 --> 01:05:11,161
+we can continue to run the campaign as it is.
+
+1047
+01:05:12,010 --> 01:05:15,501
+There's no problem with that. Um, so, so,
+
+1048
+01:05:15,838 --> 01:05:18,618
+we can just continue. And there'll be no change.
+
+1049
+01:05:18,619 --> 01:05:22,018
+And,
+
+1050
+01:05:22,019 --> 01:05:24,077
+okay, so, so basically we,
+
+1051
+01:05:24,078 --> 01:05:27,169
+uhm, but then, uh,
+
+1052
+01:05:27,180 --> 01:05:29,926
+for the payments and whatnot, how this,
+
+1053
+01:05:29,927 --> 01:05:34,698
+how the, how that thing will work?
+
+1054
+01:05:34,699 --> 01:05:36,969
+We, uhm, so,
+
+1055
+01:05:37,022 --> 01:05:40,178
+so, uhm, I, I think at the moment you're,
+
+1056
+01:05:40,424 --> 01:05:42,866
+realistically you're spending, uh,
+
+1057
+01:05:42,876 --> 01:05:45,979
+about $700 a month at the moment.
+
+1058
+01:05:46,374 --> 01:05:50,783
+Yeah. So, we will charge you that every month.
+
+1059
+01:05:50,784 --> 01:05:54,536
+And, uhm, and, and if it's more,
+
+1060
+01:05:54,537 --> 01:05:57,148
+then we, we, we will charge you a bit more.
+
+1061
+01:05:57,171 --> 01:05:59,276
+If it's less, then we will,
+
+1062
+01:05:59,277 --> 01:06:01,520
+uhm, charge you less the following month.
+
+1063
+01:06:01,938 --> 01:06:04,192
+We don't make money on the,
+
+1064
+01:06:04,193 --> 01:06:06,858
+uh, marketing. It's just one of the services.
+
+1065
+01:06:06,859 --> 01:06:10,656
+It's just that we provide for our ultimate agencies.
+
+1066
+01:06:11,656 --> 01:06:14,073
+Okay. That's,
+
+1067
+01:06:14,074 --> 01:06:16,211
+that, that's really good to know. Seriously.
+
+1068
+01:06:16,212 --> 01:06:19,480
+I mean, uhm. I was not aware of you.
+
+1069
+01:06:19,481 --> 01:06:22,714
+In fact, I think Ali, you are not aware of that part either.
+
+1070
+01:06:24,490 --> 01:06:27,292
+Yeah, because we were really worried about,
+
+1071
+01:06:27,293 --> 01:06:29,404
+uhm, like,
+
+1072
+01:06:29,405 --> 01:06:31,445
+do we have to hire somebody? Or,
+
+1073
+01:06:32,376 --> 01:06:36,114
+like, how this thing will happen afterwards.
+
+1074
+01:06:37,109 --> 01:06:40,524
+But it's good to know that we do have,
+
+1075
+01:06:40,525 --> 01:06:42,883
+uh, this option. So, that's, uh, that's,
+
+1076
+01:06:43,883 --> 01:06:46,461
+that's good. The, you know, to know.
+
+1077
+01:06:46,462 --> 01:06:49,090
+Yeah. Um, Ali, do you have, uh, any other questions?
+
+1078
+01:06:49,091 --> 01:06:52,352
+Uh,
+
+1079
+01:06:52,363 --> 01:06:54,922
+let me let me think.
+
+1080
+01:06:54,923 --> 01:06:59,543
+Just give me a minute. Thank much.
+
+1081
+01:06:59,544 --> 01:07:04,765
+And, uh, just one other thing that your
+
+1082
+01:07:04,766 --> 01:07:07,289
+Nova agent is working right now or not?
+
+1083
+01:07:07,517 --> 01:07:10,191
+Because we got a customer, uh,
+
+1084
+01:07:10,212 --> 01:07:12,451
+who is, who, like,
+
+1085
+01:07:12,452 --> 01:07:15,138
+uh, as we discussed earlier,
+
+1086
+01:07:15,139 --> 01:07:17,158
+uh, we got leads,
+
+1087
+01:07:17,159 --> 01:07:20,086
+but when we talk, they say we need,
+
+1088
+01:07:20,087 --> 01:07:22,165
+uh, something, uh,
+
+1089
+01:07:22,186 --> 01:07:25,071
+cheaper than yours. And we want
+
+1090
+01:07:25,072 --> 01:07:27,106
+<v Syed A Bilgrami>some leads, which are broke,
+
+1091
+01:07:27,268 --> 01:07:29,666
+basically leads, which are broke.
+
+1092
+01:07:29,667 --> 01:07:33,121
+Yeah. They have no money. They have no money.
+
+1093
+01:07:33,504 --> 01:07:36,202
+So today, a lead said that we,
+
+1094
+01:07:36,297 --> 01:07:40,828
+I need a basic voice agent within 50 to 60 Aussie
+
+1095
+01:07:40,829 --> 01:07:45,433
+dollars. So, we were thinking that if your NOAA agent
+
+1096
+01:07:45,434 --> 01:07:48,503
+is working with that, that will be beneficial.
+
+1097
+01:07:48,866 --> 01:07:51,840
+Okay. So my, my, my question is,
+
+1098
+01:07:52,960 --> 01:07:56,430
+if they're looking to pay 50 to 60 dollars,
+
+1099
+01:07:56,431 --> 01:08:00,171
+um, what are they looking to,
+
+1100
+01:08:00,172 --> 01:08:03,422
+uh, uhm. The pay per minute?
+
+1101
+01:08:04,422 --> 01:08:07,050
+Actually, we did not, uh, I did not ask that.
+
+1102
+01:08:08,050 --> 01:08:10,156
+I uhm, basically, I mean, I, I asked that, uh, customer,
+
+1103
+01:08:10,157 --> 01:08:12,400
+he is, is starting the business,
+
+1104
+01:08:12,733 --> 01:08:14,833
+right? Yeah. And, uhm,
+
+1105
+01:08:14,834 --> 01:08:18,212
+and of course, uhm, for starting of the business,
+
+1106
+01:08:18,213 --> 01:08:21,048
+uhm, like, they are on budget,
+
+1107
+01:08:21,049 --> 01:08:25,602
+<v Chao liu>uhm, and they, they don't even know how many calls they will
+
+1108
+01:08:25,757 --> 01:08:28,350
+get. Yeah. Either.
+
+1109
+01:08:29,350 --> 01:08:31,620
+I think I remember that, uh,
+
+1110
+01:08:31,631 --> 01:08:35,449
+we have a pay-as-you-go model option as well in the Naughty.
+
+1111
+01:08:35,904 --> 01:08:38,711
+Am I right? Yes.
+
+1112
+01:08:39,711 --> 01:08:43,886
+So I would just sell the pay-as-you-go option.
+
+1113
+01:08:43,887 --> 01:08:46,786
+30, 40, 50 Aussie Dollars,
+
+1114
+01:08:46,787 --> 01:08:51,515
+it's up to you. And just say you're paying whatever amount
+
+1115
+01:08:51,516 --> 01:08:54,013
+per, uhm, per call, per minute.
+
+1116
+01:08:55,013 --> 01:08:57,585
+So, uh, if we go to the,
+
+1117
+01:08:57,586 --> 01:08:59,946
+pay as you go model, there is no problem,
+
+1118
+01:08:59,947 --> 01:09:04,620
+but, uh, if we sell this service through retail,
+
+1119
+01:09:05,037 --> 01:09:07,051
+it will be expensive for the client.
+
+1120
+01:09:08,149 --> 01:09:10,265
+<v Syed A Bilgrami>And us, and us as well,
+
+1121
+01:09:10,266 --> 01:09:13,730
+because retail is expensive. Yeah.
+
+1122
+01:09:13,731 --> 01:09:16,205
+Yes,
+
+1123
+01:09:16,206 --> 01:09:21,134
+but, but my, my, my counterargument to that is that,
+
+1124
+01:09:21,135 --> 01:09:25,750
+uhm, I can't see any compester offering anything cheaper.
+
+1125
+01:09:26,750 --> 01:09:31,511
+And Australia, we have seen people are selling voice agents in
+
+1126
+01:09:31,512 --> 01:09:33,873
+48, uh,
+
+1127
+01:09:33,883 --> 01:09:37,646
+Aussie Dollars, and 200 calls and other stuff.
+
+1128
+01:09:37,647 --> 01:09:40,271
+48, uh,
+
+1129
+01:09:40,281 --> 01:09:42,835
+Aussie Dollars, 400 calls.
+
+1130
+01:09:42,836 --> 01:09:45,891
+200 calls. For 200 calls.
+
+1131
+01:09:46,367 --> 01:09:48,416
+Yeah, let me find the link. Yeah,
+
+1132
+01:09:48,417 --> 01:09:52,394
+um, send it to me because that's even cheaper than the UK.
+
+1133
+01:09:53,394 --> 01:09:57,713
+So that's why we were thinking that how we can reduce the cost.
+
+1134
+01:09:57,714 --> 01:10:01,110
+Um, send it to me because I,
+
+1135
+01:10:01,111 --> 01:10:03,813
+I, I, I, I tell you one thing that,
+
+1136
+01:10:03,814 --> 01:10:06,838
+um, so in the UK we had a compester.
+
+1137
+01:10:07,015 --> 01:10:10,548
+They're called Hey Jodie. Okay.
+
+1138
+01:10:10,918 --> 01:10:13,783
+And they were advertising 50% off.
+
+1139
+01:10:13,784 --> 01:10:15,912
+And they for unlimited calls.
+
+1140
+01:10:17,606 --> 01:10:21,403
+Okay. However, and we thought this was incredible.
+
+1141
+01:10:21,404 --> 01:10:26,255
+It's really cheap. Even the cheapest agent you can get on offer
+
+1142
+01:10:26,256 --> 01:10:29,988
+that. Okay. And then we started to talk to some people.
+
+1143
+01:10:29,989 --> 01:10:33,220
+Some of their clients. And their clients said,
+
+1144
+01:10:33,239 --> 01:10:35,901
+actually, they have a,
+
+1145
+01:10:35,902 --> 01:10:38,701
+uhm, they have a,
+
+1146
+01:10:39,019 --> 01:10:44,143
+a subclause in their Terms and Conditions that says that,
+
+1147
+01:10:44,144 --> 01:10:48,850
+uhm, number one, Hey Jody has the right to
+
+1148
+01:10:48,851 --> 01:10:51,295
+cancel the contract. Number two,
+
+1149
+01:10:51,373 --> 01:10:55,026
+the unlimited is only up to 1,000 minutes.
+
+1150
+01:10:56,026 --> 01:11:00,395
+Okay, so, they are actually just using,
+
+1151
+01:11:00,396 --> 01:11:03,796
+they're using that as a marketing, not as real business.
+
+1152
+01:11:03,797 --> 01:11:08,796
+Uh
+
+1153
+01:11:08,941 --> 01:11:13,025
+Okay, that's number one. Number two, number two is,
+
+1154
+01:11:13,026 --> 01:11:15,568
+just remember, uhm,
+
+1155
+01:11:15,579 --> 01:11:18,252
+you are offering, and so,
+
+1156
+01:11:18,398 --> 01:11:20,876
+just remember, your client says they've got no money.
+
+1157
+01:11:21,213 --> 01:11:22,644
+They're just starting out as a
+
+1158
+01:11:22,645 --> 01:11:26,585
+<v Chao liu>business, right? Yeah. Okay,
+
+1159
+01:11:26,586 --> 01:11:28,798
+let me ask you, how many calls,
+
+1160
+01:11:28,799 --> 01:11:31,263
+if you don't have any Facebook marketing,
+
+1161
+01:11:31,526 --> 01:11:34,515
+how many calls do you get? How you have as a new business,
+
+1162
+01:11:34,909 --> 01:11:36,989
+a day, or a week?
+
+1163
+01:11:38,012 --> 01:11:40,028
+Hardly any. Yeah,
+
+1164
+01:11:40,124 --> 01:11:42,508
+yeah. So, actually,
+
+1165
+01:11:42,509 --> 01:11:45,009
+your risk is very low, okay?
+
+1166
+01:11:45,010 --> 01:11:49,413
+The reason why these people can offer this is because they know that the
+
+1167
+01:11:49,414 --> 01:11:53,712
+majority of small businesses will get 1,
+
+1168
+01:11:53,713 --> 01:11:57,231
+2, maybe maximum 3 calls a day.
+
+1169
+01:11:58,277 --> 01:12:01,199
+And only during working hours, er, working days.
+
+1170
+01:12:01,455 --> 01:12:03,588
+So, maybe 22 days in a,
+
+1171
+01:12:03,791 --> 01:12:06,279
+in, in a week. you know,
+
+1172
+01:12:06,688 --> 01:12:09,383
+in a month. So, maybe maximum,
+
+1173
+01:12:09,461 --> 01:12:13,585
+maximum 50 calls in a month.
+
+1174
+01:12:13,908 --> 01:12:16,400
+And because they're small businesses,
+
+1175
+01:12:16,436 --> 01:12:21,095
+most people don't like talking to bots, most people.
+
+1176
+01:12:21,096 --> 01:12:25,610
+The, the naughty average call is only one minute or 54
+
+1177
+01:12:25,611 --> 01:12:28,137
+seconds, I think. Okay,
+
+1178
+01:12:28,346 --> 01:12:31,464
+so, so actually, realistically,
+
+1179
+01:12:32,035 --> 01:12:34,531
+maybe it's only 50 minutes. 50,
+
+1180
+01:12:34,532 --> 01:12:36,940
+50 minutes at, 20,
+
+1181
+01:12:36,941 --> 01:12:39,928
+20 cents. Your cost is,
+
+1182
+01:12:39,929 --> 01:12:42,189
+hmm,
+
+1183
+01:12:42,200 --> 01:12:44,744
+okay, maybe 10, 10 dollars,
+
+1184
+01:12:44,745 --> 01:12:47,911
+10, 15 dollars maximum. That's your cost.
+
+1185
+01:12:48,335 --> 01:12:52,362
+Okay, that's why some people can sell at least,
+
+1186
+01:12:52,363 --> 01:12:54,970
+low price, because they're making a lower margin.
+
+1187
+01:12:55,042 --> 01:12:57,870
+But that's why, for you as an agency,
+
+1188
+01:12:58,476 --> 01:13:00,579
+you make money on the upselling,
+
+1189
+01:13:00,619 --> 01:13:03,714
+not on just the voice. So,
+
+1190
+01:13:03,765 --> 01:13:07,104
+this is, you know, just speaking from experience.
+
+1191
+01:13:07,902 --> 01:13:10,158
+Yeah, yeah, yeah. And, and this is the point that,
+
+1192
+01:13:10,159 --> 01:13:14,897
+uhm, I totally think that we had that conversation in the past as
+
+1193
+01:13:14,898 --> 01:13:17,556
+well, but, uh, but what, uh,
+
+1194
+01:13:17,567 --> 01:13:20,227
+we are talking about what we,
+
+1195
+01:13:20,237 --> 01:13:22,818
+the chat that we had earlier with Avi,
+
+1196
+01:13:23,126 --> 01:13:25,280
+right, and Avi, You and, in fact,
+
+1197
+01:13:25,281 --> 01:13:28,688
+if you, if you, uh, look into the chat as well,
+
+1198
+01:13:29,197 --> 01:13:31,683
+we are, uhm, Avi asked about,
+
+1199
+01:13:31,684 --> 01:13:35,181
+uh, some, like, our opinion on,
+
+1200
+01:13:35,189 --> 01:13:38,348
+on some voice agents as well. He gave us some samples.
+
+1201
+01:13:39,102 --> 01:13:42,004
+So, so we are talking about, uh, about that part,
+
+1202
+01:13:42,005 --> 01:13:44,159
+because Avi said that, uh, we,
+
+1203
+01:13:44,361 --> 01:13:48,958
+he can incorporate Nova agent with Aussie
+
+1204
+01:13:48,959 --> 01:13:52,776
+accent, because then that will make our,
+
+1205
+01:13:52,777 --> 01:13:55,351
+uhm, our job much, much easier,
+
+1206
+01:13:55,352 --> 01:13:58,519
+because then we can compete on the price as well.
+
+1207
+01:13:58,520 --> 01:14:01,240
+Guys,
+
+1208
+01:14:01,241 --> 01:14:04,266
+I, I, I, I would say that,
+
+1209
+01:14:04,267 --> 01:14:07,326
+from where you are at the moment,
+
+1210
+01:14:07,327 --> 01:14:11,890
+it's probably more important you study your competitors.
+
+1211
+01:14:11,891 --> 01:14:14,337
+How your competitors are selling,
+
+1212
+01:14:14,602 --> 01:14:19,348
+and how they are positioning their offer,
+
+1213
+01:14:19,772 --> 01:14:22,849
+rather than, uhm,
+
+1214
+01:14:22,859 --> 01:14:24,902
+trying to cut the cost.
+
+1215
+01:14:25,241 --> 01:14:29,776
+I, I will be very, very surprised if your competitors are using
+
+1216
+01:14:29,812 --> 01:14:32,704
+a cheaper model than retail. I'll be very,
+
+1217
+01:14:32,705 --> 01:14:34,771
+very surprised. No,
+
+1218
+01:14:34,772 --> 01:14:38,667
+no, that, that, that, that, that, that part I understand,
+
+1219
+01:14:38,668 --> 01:14:42,867
+but what I'm saying is that I'm, I'm referring to the conversation that we
+
+1220
+01:14:42,868 --> 01:14:45,108
+had. We had earlier with Avi,
+
+1221
+01:14:46,097 --> 01:14:49,857
+right? And Avi said that he's going to incorporate,
+
+1222
+01:14:49,858 --> 01:14:52,800
+um,
+
+1223
+01:14:52,811 --> 01:14:56,901
+Aussie voice, Aussie voices with NOAA agent.
+
+1224
+01:14:57,262 --> 01:14:59,999
+And the reason that we are going for the NOAA agent. agent is then
+
+1225
+01:15:00,113 --> 01:15:04,688
+because we got like 5,000 credits on our
+
+1226
+01:15:04,689 --> 01:15:08,688
+account. So, which means that we don't even have to go for retail route.
+
+1227
+01:15:09,100 --> 01:15:12,641
+So we can, we can, we can ditch all together retail.
+
+1228
+01:15:13,641 --> 01:15:16,199
+I get that. All I'm saying is,
+
+1229
+01:15:16,200 --> 01:15:20,453
+look, look, there's a, um,
+
+1230
+01:15:20,463 --> 01:15:23,075
+number one, I don't think anyone's wrong. Uh,
+
+1231
+01:15:23,086 --> 01:15:27,062
+that's number one. Number two is that I think,
+
+1232
+01:15:27,063 --> 01:15:29,786
+um,
+
+1233
+01:15:30,286 --> 01:15:36,007
+I think that,
+
+1234
+01:15:36,008 --> 01:15:36,796
+um, the-the-the way I run my-my agency is slightly different to-to-to Avies and, um,
+
+1235
+01:15:36,797 --> 01:15:39,286
+both, uh, work, okay?
+
+1236
+01:15:39,287 --> 01:15:44,174
+So, the way I-I-I run my agency is that when I first start
+
+1237
+01:15:44,781 --> 01:15:49,541
+working with a client, I want to offer them the best voice that
+
+1238
+01:15:49,542 --> 01:15:54,749
+I can. And the reason why I want to do that is
+
+1239
+01:15:55,303 --> 01:16:00,052
+a lot of clients at the moment, they are still unsure about AI voice.
+
+1240
+01:16:00,726 --> 01:16:05,582
+So when you offer them a slightly lower
+
+1241
+01:16:05,583 --> 01:16:09,692
+latency, a slightly higher latency voice bot,
+
+1242
+01:16:10,974 --> 01:16:15,395
+an accent which is not as good. as Retail or 11labs,
+
+1243
+01:16:15,396 --> 01:16:17,770
+I think that's a challenge, okay?
+
+1244
+01:16:17,771 --> 01:16:21,532
+Uhm, because whilst everyone wants to say,
+
+1245
+01:16:21,867 --> 01:16:23,878
+I want to have the cheapest, cheapest price,
+
+1246
+01:16:23,979 --> 01:16:26,011
+they also want to have the best, best bot.
+
+1247
+01:16:26,012 --> 01:16:28,908
+So, uhm,
+
+1248
+01:16:28,909 --> 01:16:33,166
+my, how I've run my agency is that I have always said,
+
+1249
+01:16:33,277 --> 01:16:37,796
+look, uhm, I will give you the best bot possible when you
+
+1250
+01:16:37,797 --> 01:16:40,075
+first start. Of course, when,
+
+1251
+01:16:40,229 --> 01:16:43,381
+once I'm more familiar with a customer,
+
+1252
+01:16:43,663 --> 01:16:47,040
+I'm more familiar with what they're selling or what they're,
+
+1253
+01:16:47,607 --> 01:16:51,487
+what they're using the bot for, uhm,
+
+1254
+01:16:51,498 --> 01:16:55,783
+and the client has, I've built more confidence of the client,
+
+1255
+01:16:56,212 --> 01:16:58,940
+then I can say to the customer,
+
+1256
+01:16:58,952 --> 01:17:01,063
+okay, maybe we can change this.
+
+1257
+01:17:01,064 --> 01:17:04,544
+Because of X, Y, Z, and, and that's when I,
+
+1258
+01:17:04,545 --> 01:17:08,825
+I change, okay, uhm,
+
+1259
+01:17:08,836 --> 01:17:13,448
+so, uhm, and, and that's also why we've been very
+
+1260
+01:17:13,449 --> 01:17:17,148
+successful up, at upselling the client.
+
+1261
+01:17:17,149 --> 01:17:21,387
+I, uhm, Voice is the entry into a,
+
+1262
+01:17:21,388 --> 01:17:24,372
+Voice, eh, Voice is the entry to AI,
+
+1263
+01:17:24,373 --> 01:17:27,982
+uhm, but that's just the beginning.
+
+1264
+01:17:27,983 --> 01:17:30,695
+That's why we're, we're selling CRM systems,
+
+1265
+01:17:30,835 --> 01:17:33,223
+we're selling OpenClause, we're selling Markzware.
+
+1266
+01:17:33,224 --> 01:17:36,964
+We're selling LeadGeneration. That way you can really make the money.
+
+1267
+01:17:37,308 --> 01:17:39,822
+Because most of you, your competitors,
+
+1268
+01:17:40,048 --> 01:17:43,309
+cannot compete against that. Yeah,
+
+1269
+01:17:43,439 --> 01:17:47,031
+I totally agree with this, that we need to,
+
+1270
+01:17:47,032 --> 01:17:49,303
+uh, enroll the clients.
+
+1271
+01:17:49,304 --> 01:17:53,162
+We aligned with, uh, uh, our best services in terms of,
+
+1272
+01:17:53,163 --> 01:17:55,546
+uh, what you were saying, that,
+
+1273
+01:17:55,802 --> 01:17:58,164
+but, uh,
+
+1274
+01:17:58,175 --> 01:18:00,724
+the reason we were asking this, that,
+
+1275
+01:18:00,725 --> 01:18:03,417
+uh, is the NOAA agent,
+
+1276
+01:18:03,418 --> 01:18:06,671
+and is right now able to work.
+
+1277
+01:18:06,956 --> 01:18:11,761
+And if we say that NOAA agent is a best quality,
+
+1278
+01:18:11,762 --> 01:18:15,291
+uh, we can easily deploy that and,
+
+1279
+01:18:15,292 --> 01:18:18,944
+uh, it's, it provides the realistic voices as well.
+
+1280
+01:18:19,411 --> 01:18:22,200
+Then, uh, and it will be good to,
+
+1281
+01:18:22,201 --> 01:18:25,291
+uh, enroll the clients on the NOAA agent.
+
+1282
+01:18:25,559 --> 01:18:29,352
+So we have the credits available,
+
+1283
+01:18:29,770 --> 01:18:34,273
+which will be cost us less and the NOAA agent itself costs
+
+1284
+01:18:34,274 --> 01:18:38,775
+us less. Then we can enroll the clients or customers to
+
+1285
+01:18:38,776 --> 01:18:43,424
+the, with cheaper offers and then we can upsell
+
+1286
+01:18:43,425 --> 01:18:45,513
+the services. Okay, look, look, look,
+
+1287
+01:18:45,600 --> 01:18:48,179
+guys, uhm, you,
+
+1288
+01:18:48,394 --> 01:18:50,408
+you can determine,
+
+1289
+01:18:50,409 --> 01:18:52,621
+whether the Novaagent,
+
+1290
+01:18:52,622 --> 01:18:55,351
+uhm,
+
+1291
+01:18:55,361 --> 01:19:00,384
+voice models are similar to 11labs
+
+1292
+01:19:00,385 --> 01:19:05,219
+or Retail. You know, that's for you to decide and that's for when
+
+1293
+01:19:05,220 --> 01:19:08,456
+you're demonstrating for, you know, for your customers.
+
+1294
+01:19:08,457 --> 01:19:11,708
+Uhm, the Novaagent for me,
+
+1295
+01:19:11,709 --> 01:19:14,843
+uhm, for some industries works great.
+
+1296
+01:19:14,928 --> 01:19:16,943
+For example, Estate Agent,
+
+1297
+01:19:17,072 --> 01:19:20,708
+okay? Uhm, I, I, I have Estate Agents where,
+
+1298
+01:19:20,709 --> 01:19:24,021
+uhm, before you they view a property,
+
+1299
+01:19:24,133 --> 01:19:26,143
+they call the client, okay?
+
+1300
+01:19:26,234 --> 01:19:30,003
+And the only, the only information they need to deliver is,
+
+1301
+01:19:30,211 --> 01:19:32,320
+hello, Tyeed, uhm,
+
+1302
+01:19:32,330 --> 01:19:37,049
+you have a, a, a viewing of a property in one hour.
+
+1303
+01:19:37,050 --> 01:19:40,657
+That's it. That's all they need to deliver. Novaagent works fine,
+
+1304
+01:19:41,236 --> 01:19:44,656
+in my opinion. Not a problem.
+
+1305
+01:19:44,957 --> 01:19:49,870
+But, if you're trying to have a deep conversation with a new customer,
+
+1306
+01:19:50,619 --> 01:19:54,734
+for me, I've always used, uhm, uhm, uhm,
+
+1307
+01:19:54,735 --> 01:19:58,888
+11labs or Retail, but using the 11labs voice agents.
+
+1308
+01:19:59,152 --> 01:20:01,746
+I've always used that. Never anything else.
+
+1309
+01:20:02,831 --> 01:20:05,429
+So, you mean to say that, uh,
+
+1310
+01:20:05,439 --> 01:20:08,175
+if you, if we want to make the best first impression,
+
+1311
+01:20:08,176 --> 01:20:10,783
+then we should use Retail or 11labs?
+
+1312
+01:20:11,783 --> 01:20:14,017
+That, that is what I've done for my clients. Yes.
+
+1313
+01:20:15,131 --> 01:20:19,741
+Uh-huh. But if, if a client says we need in the
+
+1314
+01:20:19,742 --> 01:20:22,209
+$50 and we need it into the cheaper,
+
+1315
+01:20:22,210 --> 01:20:24,403
+uh, uh, prices,
+
+1316
+01:20:24,408 --> 01:20:28,676
+then we can offer it what do you say we should offer the Nova
+
+1317
+01:20:28,677 --> 01:20:31,394
+agent or we should? Again,
+
+1318
+01:20:31,546 --> 01:20:35,510
+again, I, so it, if I had a customer who says,
+
+1319
+01:20:35,897 --> 01:20:40,102
+so, so number one, I do not believe we as a,
+
+1320
+01:20:40,103 --> 01:20:44,821
+as a group of agents, we can be beaten on price because
+
+1321
+01:20:44,915 --> 01:20:47,790
+I, I think that on the market,
+
+1322
+01:20:47,791 --> 01:20:49,891
+uhm,
+
+1323
+01:20:49,901 --> 01:20:53,757
+retail and 11labs is the best quality.
+
+1324
+01:20:54,171 --> 01:20:57,392
+Okay. No, no one can,
+
+1325
+01:20:57,393 --> 01:21:00,546
+can beat compete against the 11labs voice agent.
+
+1326
+01:21:00,679 --> 01:21:04,555
+You know, 11labs is worth $2 billion.
+
+1327
+01:21:05,029 --> 01:21:09,580
+You're not going to have a startup company who can offer better
+
+1328
+01:21:09,581 --> 01:21:11,774
+voice than 11labs. If you can,
+
+1329
+01:21:11,928 --> 01:21:16,332
+then that startup company would be all the also worth $2 billion.
+
+1330
+01:21:16,839 --> 01:21:20,006
+<v Syed A Bilgrami>Right. So, sorry to interrupt you.
+
+1331
+01:21:20,007 --> 01:21:24,737
+Basically, I was talking about this conversation that we had with Avi
+
+1332
+01:21:25,425 --> 01:21:28,000
+earlier, because Avi said, if you,
+
+1333
+01:21:28,198 --> 01:21:30,225
+you know, just put the screenshot,
+
+1334
+01:21:30,632 --> 01:21:33,339
+because Avi said that he's gonna create the,
+
+1335
+01:21:33,735 --> 01:21:37,504
+with these, these agents, he sent me the samples as well,
+
+1336
+01:21:37,505 --> 01:21:43,315
+uhm, and these agents will be incorporated
+
+1337
+01:21:43,316 --> 01:21:46,803
+into, uhm, I don't know from where he's getting the voices,
+
+1338
+01:21:46,804 --> 01:21:48,091
+maybe I think he was saying
+
+1339
+01:21:48,341 --> 01:21:51,632
+<v Chao liu>about Cartesia, or something like,
+
+1340
+01:21:51,637 --> 01:21:54,674
+yeah, something like that, uhm,
+
+1341
+01:21:54,685 --> 01:21:58,418
+but these are the things, these are the voices that he says that he's
+
+1342
+01:21:58,419 --> 01:22:00,972
+gonna incorporate into Naughty.
+
+1343
+01:22:00,973 --> 01:22:04,826
+So that, so I was referring to this part,
+
+1344
+01:22:04,827 --> 01:22:08,861
+uhm, that, uh, that what happened,
+
+1345
+01:22:08,862 --> 01:22:11,387
+like, are these agents ready,
+
+1346
+01:22:11,388 --> 01:22:15,028
+or? Uhm,
+
+1347
+01:22:15,039 --> 01:22:17,117
+what, so, so.
+
+1348
+01:22:17,118 --> 01:22:19,982
+Uhm, when I last spoke to Avi,
+
+1349
+01:22:20,213 --> 01:22:25,840
+I believe they are ready, yes? Uhm,
+
+1350
+01:22:25,850 --> 01:22:28,236
+so, yeah. Can we check that,
+
+1351
+01:22:28,498 --> 01:22:31,267
+can we check that in the, uh,
+
+1352
+01:22:31,278 --> 01:22:34,093
+NotiA pro dashboard? Yeah,
+
+1353
+01:22:34,094 --> 01:22:36,695
+you should, you, you, you should be able to.
+
+1354
+01:22:36,696 --> 01:22:38,949
+Uh, let me,
+
+1355
+01:22:39,260 --> 01:22:42,361
+let me share the screen. I have already opened that.
+
+1356
+01:22:43,361 --> 01:22:45,705
+I think we, we should have started off with this,
+
+1357
+01:22:45,942 --> 01:22:48,537
+with this. Let me Uh,
+
+1358
+01:22:48,548 --> 01:22:51,315
+yeah, yeah. That would be. So right now,
+
+1359
+01:22:51,316 --> 01:22:53,191
+uh, can you see my screen?
+
+1360
+01:22:53,192 --> 01:22:58,361
+<v Syed A Bilgrami>Yeah, I can. Yeah, yeah, yeah, yeah. So if we say
+
+1361
+01:22:58,362 --> 01:23:02,668
+Thank you. Uh,
+
+1362
+01:23:02,679 --> 01:23:05,307
+I think it's, um,
+
+1363
+01:23:05,308 --> 01:23:08,286
+uh, no, not Ultravox.
+
+1364
+01:23:08,577 --> 01:23:10,706
+Go, go, go down a bit. Yeah.
+
+1365
+01:23:11,830 --> 01:23:14,094
+Just only these agents.
+
+1366
+01:23:14,095 --> 01:23:16,765
+It's fine. We are actually,
+
+1367
+01:23:16,766 --> 01:23:20,300
+uh, I think it's Naughty Agents or Nova Agents.
+
+1368
+01:23:20,301 --> 01:23:24,256
+This is the one that we need to, It's showing,
+
+1369
+01:23:24,257 --> 01:23:26,748
+coming soon. One second,
+
+1370
+01:23:27,212 --> 01:23:34,834
+let me, Let
+
+1371
+01:23:34,835 --> 01:23:37,494
+me just have a look at this.
+
+1372
+01:24:17,105 --> 01:24:22,105
+Uhm,
+
+1373
+01:24:22,437 --> 01:24:24,441
+so, yeah,
+
+1374
+01:24:24,442 --> 01:24:27,933
+I'm not sure whether Avi has enabled it,
+
+1375
+01:24:27,934 --> 01:24:31,644
+but I know the, I know that,
+
+1376
+01:24:32,644 --> 01:24:35,017
+I know that Avi had already,
+
+1377
+01:24:35,018 --> 01:24:38,301
+uhm,
+
+1378
+01:24:38,311 --> 01:24:41,158
+uploaded the, the Aussie,
+
+1379
+01:24:41,159 --> 01:24:43,803
+uhm,
+
+1380
+01:24:43,814 --> 01:24:48,526
+models, but maybe he hasn't enabled it for people.
+
+1381
+01:24:48,623 --> 01:24:53,160
+So that's something we can go to Avi and get that
+
+1382
+01:24:53,161 --> 01:24:57,662
+enabled. Because then it will be really
+
+1383
+01:24:57,663 --> 01:25:00,707
+easy for us because then we don't,
+
+1384
+01:25:00,940 --> 01:25:04,081
+we don't even have to go for, uhm,
+
+1385
+01:25:04,092 --> 01:25:06,561
+well, Avi was saying that a similar kind of quality,
+
+1386
+01:25:07,210 --> 01:25:12,266
+right? Uhm, but then we, we don't have to go for one more layer
+
+1387
+01:25:12,573 --> 01:25:15,373
+of retail. Because right now,
+
+1388
+01:25:15,374 --> 01:25:17,420
+uhm,
+
+1389
+01:25:17,431 --> 01:25:20,145
+we are paying separately to retail.
+
+1390
+01:25:20,400 --> 01:25:23,077
+We are paying, you know, there's a, there,
+
+1391
+01:25:23,078 --> 01:25:25,264
+there are too many people in between.
+
+1392
+01:25:26,264 --> 01:25:28,355
+Yeah, look, guys, I,
+
+1393
+01:25:28,356 --> 01:25:31,953
+I, I get it. And, uhm, uhm,
+
+1394
+01:25:31,964 --> 01:25:34,321
+it, it, it, it, it makes sense from, from,
+
+1395
+01:25:34,322 --> 01:25:37,040
+from you guys in terms of, uhm,
+
+1396
+01:25:37,050 --> 01:25:39,263
+just, uhm, uhm,
+
+1397
+01:25:39,264 --> 01:25:43,672
+uh, let, uhm, if you go on the group and request the,
+
+1398
+01:25:43,673 --> 01:25:46,135
+uhm, the, uh, the Aussie,
+
+1399
+01:25:46,136 --> 01:25:49,727
+uh, agents to be activated,
+
+1400
+01:25:49,955 --> 01:25:53,171
+and then for you guys to check out the quality first.
+
+1401
+01:25:53,442 --> 01:25:56,319
+That, that, that's what I would say to you. Yeah,
+
+1402
+01:25:56,320 --> 01:25:58,377
+yeah, yeah, of course. But, but we, we,
+
+1403
+01:25:58,378 --> 01:26:01,122
+we want to first find out whether they are active or not.
+
+1404
+01:26:01,123 --> 01:26:03,664
+But, but I think that now we got the answer,
+
+1405
+01:26:04,242 --> 01:26:07,078
+so, so we will, we will ask Avi about that,
+
+1406
+01:26:07,079 --> 01:26:09,669
+no stress. Yeah, yeah, yeah. And,
+
+1407
+01:26:09,670 --> 01:26:11,759
+uhm, and we will be,
+
+1408
+01:26:11,760 --> 01:26:15,576
+uhm, yeah, you were also saying something about having,
+
+1409
+01:26:15,577 --> 01:26:19,676
+uh, a subgroup. Yeah,
+
+1410
+01:26:19,677 --> 01:26:22,059
+so the, uhm,
+
+1411
+01:26:22,070 --> 01:26:25,589
+the, so if you wanted the serum subdomain,
+
+1412
+01:26:25,590 --> 01:26:29,588
+just let me know what your subdomain name is,
+
+1413
+01:26:29,589 --> 01:26:33,392
+and then we can start to build that in. OK,
+
+1414
+01:26:33,393 --> 01:26:36,383
+so, uhm, Ali, uhm,
+
+1415
+01:26:36,394 --> 01:26:39,705
+what should we, do we need to create a domain,
+
+1416
+01:26:39,706 --> 01:26:42,152
+or can we just put it under the automate.io?
+
+1417
+01:26:42,153 --> 01:26:45,575
+Uh.
+
+1418
+01:26:42,338 --> 01:26:47,338
+Uhm.
+
+1419
+01:26:48,491 --> 01:26:53,320
+Why do we need subdomain?
+
+1420
+01:26:54,320 --> 01:26:58,720
+So, this, so, if you wanted to have a white label CRM system,
+
+1421
+01:26:58,853 --> 01:27:03,170
+then we need to give you the subdomain.
+
+1422
+01:27:03,171 --> 01:27:05,687
+So,
+
+1423
+01:27:05,688 --> 01:27:07,699
+if, if we need that,
+
+1424
+01:27:07,777 --> 01:27:10,801
+then the automate.io will be okay,
+
+1425
+01:27:11,050 --> 01:27:13,733
+because, ah, this is the main.
+
+1426
+01:27:15,143 --> 01:27:18,478
+Okay, but, but, but we need a subdomain for it.
+
+1427
+01:27:18,479 --> 01:27:21,176
+So, for example, the, the phone system,
+
+1428
+01:27:21,177 --> 01:27:25,399
+you've got a subdomain, right? For the CRM system,
+
+1429
+01:27:25,400 --> 01:27:28,483
+you need a subdomain as well. Like,
+
+1430
+01:27:28,484 --> 01:27:32,794
+we, we have the app.deautomate.io Yes,
+
+1431
+01:27:33,087 --> 01:27:36,385
+correct. Okay.
+
+1432
+01:27:36,386 --> 01:27:38,437
+Oh, I think, uhm,
+
+1433
+01:27:38,448 --> 01:27:41,109
+yeah, sorry.
+
+1434
+01:27:41,173 --> 01:27:43,854
+Can we, can we put, so we need to create an A record,
+
+1435
+01:27:43,855 --> 01:27:48,818
+right? Right,
+
+1436
+01:27:48,819 --> 01:27:53,185
+so, can we put, can we just select client.theautomate.io.
+
+1437
+01:27:53,186 --> 01:27:56,448
+Okay, alright, we can work with that. Ali,
+
+1438
+01:28:06,023 --> 01:28:10,064
+Yes, if we are providing to the clients,
+
+1439
+01:28:10,065 --> 01:28:13,999
+uh, for their lead nurturing and other stuff,
+
+1440
+01:28:14,394 --> 01:28:18,909
+lead management, then it will be the best idea that we make the
+
+1441
+01:28:18,910 --> 01:28:21,250
+subdomain with their agency name or,
+
+1442
+01:28:21,251 --> 01:28:24,101
+uh, business name or their own name.
+
+1443
+01:28:24,818 --> 01:28:27,690
+Then, that,
+
+1444
+01:28:27,691 --> 01:28:30,171
+that's good. Okay,
+
+1445
+01:28:30,172 --> 01:28:32,458
+um, let's, let's go with that then,
+
+1446
+01:28:32,459 --> 01:28:34,553
+guys. Uh, but,
+
+1447
+01:28:34,554 --> 01:28:37,230
+but, uh, sorry, but, um, what Ali was saying,
+
+1448
+01:28:37,231 --> 01:28:39,288
+is something different. Uh,
+
+1449
+01:28:39,298 --> 01:28:43,898
+what Ali is saying is that, if we go for a client one,
+
+1450
+01:28:44,125 --> 01:28:46,645
+right, uh, say customer,
+
+1451
+01:28:46,646 --> 01:28:49,347
+uhm, Chao, for example,
+
+1452
+01:28:49,574 --> 01:28:53,310
+then what he's saying is that the subdomain needs to be,
+
+1453
+01:28:53,311 --> 01:28:58,307
+needs to be chao.theautomate.io,
+
+1454
+01:28:58,308 --> 01:29:00,530
+something, something like that.
+
+1455
+01:29:00,968 --> 01:29:04,306
+No, no, no, no, no, no, no, no, because all the clients will be
+
+1456
+01:29:04,307 --> 01:29:06,528
+going to, it, it, it, it's,
+
+1457
+01:29:07,161 --> 01:29:09,335
+so.
+
+1458
+01:29:15,655 --> 01:29:18,561
+So, it's a bit like you going to here,
+
+1459
+01:29:18,562 --> 01:29:19,771
+right? So, so, all of our agencies are going to this to access the
+
+1460
+01:29:20,175 --> 01:29:22,314
+CRM system. My question is,
+
+1461
+01:29:22,548 --> 01:29:26,728
+for all of your clients, if you want to give them CRM,
+
+1462
+01:29:26,909 --> 01:29:33,137
+what, what subdomain do you want them to use to access the ultimate.io's
+
+1463
+01:29:33,222 --> 01:29:35,749
+CRM system? Then it's,
+
+1464
+01:29:35,994 --> 01:29:40,624
+I think this is, Quite simple that
+
+1465
+01:29:40,779 --> 01:29:44,261
+crm.theultimate.io will be okay.
+
+1466
+01:29:44,725 --> 01:29:49,163
+Am I right? But no, no, but crm.ultimate.io is already,
+
+1467
+01:29:49,164 --> 01:29:52,901
+uhm, assigned to us. Right?
+
+1468
+01:29:52,902 --> 01:29:55,705
+I mean, I mean,
+
+1469
+01:29:55,706 --> 01:29:58,908
+crm.ultimate.io is already us.
+
+1470
+01:29:59,908 --> 01:30:03,788
+No, I think there is no subdomain.
+
+1471
+01:30:03,789 --> 01:30:04,294
+Okay,
+
+1472
+01:30:04,295 --> 01:30:06,699
+<v Chao liu>there is no subdomain. Yes.
+
+1473
+01:30:07,968 --> 01:30:10,826
+Okay, sorry, sorry, it is crm.naughty.io.
+
+1474
+01:30:10,827 --> 01:30:15,373
+Okay, sorry, sorry. Yeah, yeah, we always use the crm.naughty.io.
+
+1475
+01:30:15,374 --> 01:30:19,239
+Our clients will be using crm.theultimate.io.
+
+1476
+01:30:19,740 --> 01:30:21,846
+Fine, we can work with that.
+
+1477
+01:30:21,847 --> 01:30:24,062
+Yeah,
+
+1478
+01:30:24,063 --> 01:30:26,081
+I think it's okay. Right, Saeed?
+
+1479
+01:30:26,899 --> 01:30:32,056
+Yeah, that's fine. Okay, uhm,
+
+1480
+01:30:32,067 --> 01:30:35,223
+we will set that up. It will take us, uhm,
+
+1481
+01:30:35,234 --> 01:30:37,515
+a day or two. Once it's set up,
+
+1482
+01:30:37,516 --> 01:30:39,776
+I will let you know. Yeah.
+
+1483
+01:30:39,777 --> 01:30:42,234
+Sure, no problem.
+
+1484
+01:30:42,235 --> 01:30:44,954
+No problem. Okay.
+
+1485
+01:30:44,955 --> 01:30:47,775
+Uh, yeah. Was there anything else,
+
+1486
+01:30:47,776 --> 01:30:52,778
+guys? Um,
+
+1487
+01:30:52,789 --> 01:30:57,295
+I don't think. I don't think that we have anything else.
+
+1488
+01:30:57,296 --> 01:30:59,627
+Okay. Well,
+
+1489
+01:30:59,628 --> 01:31:04,452
+let's, let's stop there. And if you've got any more questions,
+
+1490
+01:31:04,453 --> 01:31:07,922
+we, we're always on WhatsApp. Oh,
+
+1491
+01:31:07,923 --> 01:31:09,932
+okay. Okay.
+
+1492
+01:31:09,933 --> 01:31:12,107
+Thank you, Joe. All right. Thanks, guys.
+
+1493
+01:31:12,108 --> 01:31:14,155
+Cheers. Bye. Thank Joe. Thank you. Thank you,
+
+1494
+01:31:14,156 --> 01:31:15,069
+brother. Bye.
